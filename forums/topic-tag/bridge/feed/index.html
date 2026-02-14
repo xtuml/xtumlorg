@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>bridge &#8211; xtUML</title>
+	<atom:link href="https://xtuml.org/forums/topic-tag/bridge/feed/" rel="self" type="application/rss+xml" />
+	<link>https://xtuml.org</link>
+	<description>eXecutable Translatable UML with BridgePoint</description>
+	<lastBuildDate>Thu, 26 Sep 2019 14:35:24 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+
+<image>
+	<url>https://xtuml.org/wp-content/uploads/2020/08/gr-green-squares-sm@2x.png</url>
+	<title>bridge &#8211; xtUML</title>
+	<link>https://xtuml.org</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+<site xmlns="com-wordpress:feed-additions:1">216077450</site>	<item>
+		<title>OOA &#039;20 Questions: Domain Multiplicity</title>
+		<link>https://xtuml.org/forums/topic/ooa-20-questions-domain-multiplicity/</link>
+		
+		<dc:creator><![CDATA[Lee Riemenschneider]]></dc:creator>
+		<pubDate>Thu, 26 Sep 2019 14:35:24 +0000</pubDate>
+				<guid isPermaLink="false">http://xtuml-migrate.zipfish-sites.io/community/topic/ooa-20-questions-domain-multiplicity/</guid>
+
+					<description><![CDATA[Method: System Modeling Domain Multiplicity &#8220;instances&#8221; of domains Can a domain be reused multiple times in the same system? If so, how are messages directed to the correct instance of the domain? [Scenario] Consider domains &#8216;navigation&#8217; and &#8216;braking&#8217;. A statement within the the interior of a state action of an instance state machine in &#8216;navigation&#8217; [&#8230;]]]></description>
+										<content:encoded><![CDATA[<h1>Method: System Modeling</h1>
+<h2>Domain Multiplicity</h2>
+<p><strong><em>&#8220;instances&#8221; of domains</em></strong></p>
+<p>Can a domain be reused multiple times in the same<br />
+system? If so, how are messages directed to the correct<br />
+instance of the domain?</p>
+<p>[Scenario] Consider domains &#8216;navigation&#8217; and &#8216;braking&#8217;. A statement<br />
+within the the interior of a state action of an instance state machine in<br />
+&#8216;navigation&#8217; sends the &#8216;apply friction&#8217; message to the &#8220;left rear<br />
+instance/instantiation&#8221; of the &#8216;braking&#8217; domain.</p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">6289</post-id>	</item>
+		<item>
+		<title>Why Aren&#039;t Interfaces Tied To Components?</title>
+		<link>https://xtuml.org/forums/topic/why-arent-interfaces-tied-to-components/</link>
+		
+		<dc:creator><![CDATA[Lee Riemenschneider]]></dc:creator>
+		<pubDate>Fri, 30 Aug 2013 13:01:55 +0000</pubDate>
+				<guid isPermaLink="false">http://xtuml-migrate.zipfish-sites.io/community/topic/why-arent-interfaces-tied-to-components/</guid>
+
+					<description><![CDATA[As I&#8217;ve been working more with the &#8220;component representing domain&#8221; direction, I&#8217;ve noticed that bridges via interfaces appear to be very loosely linked to the component domain. For example, look at the HeartRateMonitor component in the GPS Watch example model. The HeartRateMonitor domain is &#8220;reused&#8221; via the Library package, but the interfaces to the domain [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>As I&#8217;ve been working more with the &#8220;component representing domain&#8221; direction, I&#8217;ve noticed that bridges via interfaces appear to be very loosely linked to the component domain. For example, look at the HeartRateMonitor component in the GPS Watch example model. The HeartRateMonitor domain is &#8220;reused&#8221; via the Library package, but the interfaces to the domain are specified outside of the HeartRateMonitor domain (and even the Library) via the HeartRateMonitorInterfaces package. Are they really considered separable? As a lark, you can add a provided interface onto the HeartRateMonitor component and formalize it to the Location interfaces. Why is this allowed? Is there any reason for this separation?</p>
+<p>My other problem with this separation comes from where the action language within the bridge occurs. It is now limited to the system integration of components. If an analyst wanted to add a procedural model to a bridge, it is now not possible. This includes domain functions. One would have to contrive a system around the domain to even allow a reuse scenario that doesn&#8217;t involve making a package of functions, that would then have to be called from the interface, most likely of the same name. Am I missing something, or is this a real issue?</p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1188</post-id>	</item>
+	</channel>
+</rss>

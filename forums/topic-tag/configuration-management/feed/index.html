@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>configuration management &#8211; xtUML</title>
+	<atom:link href="https://xtuml.org/forums/topic-tag/configuration-management/feed/" rel="self" type="application/rss+xml" />
+	<link>https://xtuml.org</link>
+	<description>eXecutable Translatable UML with BridgePoint</description>
+	<lastBuildDate>Wed, 15 Feb 2017 10:29:46 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+
+<image>
+	<url>https://xtuml.org/wp-content/uploads/2020/08/gr-green-squares-sm@2x.png</url>
+	<title>configuration management &#8211; xtUML</title>
+	<link>https://xtuml.org</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+<site xmlns="com-wordpress:feed-additions:1">216077450</site>	<item>
+		<title>Status of EGit integration</title>
+		<link>https://xtuml.org/forums/topic/status-of-egit-integration-2/</link>
+		
+		<dc:creator><![CDATA[micke.x]]></dc:creator>
+		<pubDate>Wed, 15 Feb 2017 10:29:46 +0000</pubDate>
+				<guid isPermaLink="false">http://xtuml-migrate.zipfish-sites.io/community/topic/status-of-egit-integration-2/</guid>
+
+					<description><![CDATA[Hi, is the Egit integration working as it is supposed to? I have problems using Git in BP 5.5. I try to use it in the same way that worked reasonable in BP 5.1, but I get problems when trying to set up CM for a project. Eclipse 4.5.2 BP 5.5.0 8321_Model_Element_Move EGit 4.1.1.201511131810-r The [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>Hi,</p>
+<p>is the Egit integration working as it is supposed to?</p>
+<p>I have problems using Git in BP 5.5.<br />
+I try to use it in the same way that worked reasonable in BP 5.1, but I get problems when trying to set up CM for a project.<br />
+Eclipse 4.5.2<br />
+BP 5.5.0 8321_Model_Element_Move<br />
+EGit 4.1.1.201511131810-r</p>
+<p>The problem I get is the following:<br />
+&#8211; for a Project, I select Team/Share&#8230;<br />
+&#8211; select Git<br />
+&#8211; Create&#8230;<br />
+After entering a location for the new repository, I get an error message:<br />
+&#8220;Unhandled event loop exception<br />
+Should not get here&#8221;</p>
+<p>Proceeding after this results in another error message dialog that disappears quickly.</p>
+<p>The error log is listed below.</p>
+<p>The state after the command is that<br />
+&#8211; the files seem to be copied to the new git repository OK<br />
+&#8211; label decorations are not shown for workspace items as expected</p>
+<p>Trying Team /  Synchronize Workspace and switching to Git Perspective gives another error log message:<br />
+  !ENTRY org.eclipse.ui.navigator.resources 4 0 2017-02-15 10:46:07.426<br />
+  !MESSAGE Could not acquire INavigatorContentService: Project Explorer not found.</p>
+<p>Does anyone recognize this problem?</p>
+<p>/Michael</p>
+<p>error log after create Git repository:<br />
+&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;<br />
+!ENTRY org.eclipse.ui 4 0 2017-02-15 10:42:51.501<br />
+!MESSAGE Unhandled event loop exception<br />
+!STACK 0<br />
+java.lang.InternalError: Should not get here<br />
+	at sun.nio.fs.WindowsNativeDispatcher.CreateSymbolicLink0(Native Method)<br />
+	at sun.nio.fs.WindowsNativeDispatcher.CreateSymbolicLink(Unknown Source)<br />
+	at sun.nio.fs.WindowsFileSystemProvider.createSymbolicLink(Unknown Source)<br />
+	at java.nio.file.Files.createSymbolicLink(Unknown Source)<br />
+	at org.eclipse.jgit.util.FileUtils.createSymLink(FileUtils.java:415)<br />
+	at org.eclipse.jgit.util.FS.createSymLink(FS.java:704)<br />
+	at org.eclipse.jgit.util.FS_Win32.detectSymlinkSupport(FS_Win32.java:171)<br />
+	at org.eclipse.jgit.util.FS_Win32.supportsSymlinks(FS_Win32.java:162)<br />
+	at org.eclipse.jgit.internal.storage.file.FileRepository.create(FileRepository.java:306)<br />
+	at org.eclipse.jgit.api.InitCommand.call(InitCommand.java:115)<br />
+	at org.eclipse.egit.ui.internal.repository.NewRepositoryWizard.performFinish(NewRepositoryWizard.java:77)<br />
+	at org.eclipse.jface.wizard.WizardDialog.finishPressed(WizardDialog.java:799)<br />
+	at org.eclipse.jface.wizard.WizardDialog.buttonPressed(WizardDialog.java:429)<br />
+	at org.eclipse.jface.dialogs.Dialog$2.widgetSelected(Dialog.java:619)<br />
+	at org.eclipse.swt.widgets.TypedListener.handleEvent(TypedListener.java:248)<br />
+	at org.eclipse.swt.widgets.EventTable.sendEvent(EventTable.java:84)<br />
+	at org.eclipse.swt.widgets.Display.sendEvent(Display.java:4362)<br />
+	at org.eclipse.swt.widgets.Widget.sendEvent(Widget.java:1113)<br />
+	at org.eclipse.swt.widgets.Display.runDeferredEvents(Display.java:4180)<br />
+	at org.eclipse.swt.widgets.Display.readAndDispatch(Display.java:3769)<br />
+	at org.eclipse.jface.window.Window.runEventLoop(Window.java:827)<br />
+	at org.eclipse.jface.window.Window.open(Window.java:803)<br />
+	at org.eclipse.egit.ui.internal.sharing.ExistingOrNewPage$3.widgetSelected(ExistingOrNewPage.java:186)<br />
+	at org.eclipse.swt.widgets.TypedListener.handleEvent(TypedListener.java:248)<br />
+	at org.eclipse.swt.widgets.EventTable.sendEvent(EventTable.java:84)<br />
+	at org.eclipse.swt.widgets.Display.sendEvent(Display.java:4362)<br />
+	at org.eclipse.swt.widgets.Widget.sendEvent(Widget.java:1113)<br />
+	at org.eclipse.swt.widgets.Display.runDeferredEvents(Display.java:4180)<br />
+	at org.eclipse.swt.widgets.Display.readAndDispatch(Display.java:3769)<br />
+	at org.eclipse.jface.window.Window.runEventLoop(Window.java:827)<br />
+	at org.eclipse.jface.window.Window.open(Window.java:803)<br />
+	at org.eclipse.team.internal.ui.wizards.ConfigureProjectWizard.openWizard(ConfigureProjectWizard.java:224)<br />
+	at org.eclipse.team.internal.ui.wizards.ConfigureProjectWizard.shareProjects(ConfigureProjectWizard.java:124)<br />
+	at org.eclipse.team.internal.ui.actions.ConfigureProjectAction$1.run(ConfigureProjectAction.java:39)<br />
+	at org.eclipse.team.internal.ui.actions.TeamAction$3.run(TeamAction.java:266)<br />
+	at org.eclipse.swt.custom.BusyIndicator.showWhile(BusyIndicator.java:70)<br />
+	at org.eclipse.team.internal.ui.actions.TeamAction.run(TeamAction.java:263)<br />
+	at org.eclipse.team.internal.ui.actions.ConfigureProjectAction.execute(ConfigureProjectAction.java:33)<br />
+	at org.eclipse.team.internal.ui.actions.TeamAction.run(TeamAction.java:515)<br />
+	at org.eclipse.team.internal.ui.actions.TeamAction.runWithEvent(TeamAction.java:549)<br />
+	at org.eclipse.ui.internal.PluginAction.runWithEvent(PluginAction.java:237)<br />
+	at org.eclipse.jface.action.ActionContributionItem.handleWidgetSelection(ActionContributionItem.java:595)<br />
+	at org.eclipse.jface.action.ActionContributionItem.access$2(ActionContributionItem.java:511)<br />
+	at org.eclipse.jface.action.ActionContributionItem$5.handleEvent(ActionContributionItem.java:420)<br />
+	at org.eclipse.swt.widgets.EventTable.sendEvent(EventTable.java:84)<br />
+	at org.eclipse.swt.widgets.Display.sendEvent(Display.java:4362)<br />
+	at org.eclipse.swt.widgets.Widget.sendEvent(Widget.java:1113)<br />
+	at org.eclipse.swt.widgets.Display.runDeferredEvents(Display.java:4180)<br />
+	at org.eclipse.swt.widgets.Display.readAndDispatch(Display.java:3769)<br />
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine$4.run(PartRenderingEngine.java:1127)<br />
+	at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:337)<br />
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.run(PartRenderingEngine.java:1018)<br />
+	at org.eclipse.e4.ui.internal.workbench.E4Workbench.createAndRunUI(E4Workbench.java:156)<br />
+	at org.eclipse.ui.internal.Workbench$5.run(Workbench.java:694)<br />
+	at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:337)<br />
+	at org.eclipse.ui.internal.Workbench.createAndRunWorkbench(Workbench.java:606)<br />
+	at org.eclipse.ui.PlatformUI.createAndRunWorkbench(PlatformUI.java:150)<br />
+	at org.eclipse.ui.internal.ide.application.IDEApplication.start(IDEApplication.java:139)<br />
+	at org.eclipse.equinox.internal.app.EclipseAppHandle.run(EclipseAppHandle.java:196)<br />
+	at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.runApplication(EclipseAppLauncher.java:134)<br />
+	at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.start(EclipseAppLauncher.java:104)<br />
+	at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:380)<br />
+	at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:235)<br />
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)<br />
+	at sun.reflect.NativeMethodAccessorImpl.invoke(Unknown Source)<br />
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(Unknown Source)<br />
+	at java.lang.reflect.Method.invoke(Unknown Source)<br />
+	at org.eclipse.equinox.launcher.Main.invokeFramework(Main.java:669)<br />
+	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:608)<br />
+	at org.eclipse.equinox.launcher.Main.run(Main.java:1515)</p>
+<p>!ENTRY org.eclipse.egit.core 4 0 2017-02-15 10:43:12.093<br />
+!MESSAGE Remove repository mapping of Git mapped resource for which project or mapped git repository has disappeared: &#8216;RepositoryMapping[&lt;empty&gt; -&gt; &#8216;../../.git&#8217;, absolute path: &#8216;C:/Users/eeiilnc/git5/.git&#8217; ]&#8217;<br />
+!STACK 0<br />
+java.io.FileNotFoundException:<br />
+	at org.eclipse.egit.core.project.GitProjectData.logAndUnmapGoneMappedResource(GitProjectData.java:544)<br />
+	at org.eclipse.egit.core.project.GitProjectData.map(GitProjectData.java:510)<br />
+	at org.eclipse.egit.core.project.GitProjectData.remapAll(GitProjectData.java:479)<br />
+	at org.eclipse.egit.core.project.GitProjectData.setRepositoryMappings(GitProjectData.java:321)<br />
+	at org.eclipse.egit.core.op.ConnectProviderOperation.connectProject(ConnectProviderOperation.java:154)<br />
+	at org.eclipse.egit.core.op.ConnectProviderOperation.execute(ConnectProviderOperation.java:105)<br />
+	at org.eclipse.egit.ui.internal.sharing.SharingWizard$1.run(SharingWizard.java:113)<br />
+	at org.eclipse.jface.operation.ModalContext$ModalContextThread.run(ModalContext.java:119)</p>
+<p>!ENTRY org.eclipse.egit.core 4 0 2017-02-15 10:43:12.146<br />
+!MESSAGE Unmapping gone mapped resource {0} failed<br />
+!STACK 1<br />
+org.eclipse.team.core.TeamException: No provider registered for MicrowaveOven.<br />
+	at org.eclipse.team.internal.core.TeamPlugin.wrapException(TeamPlugin.java:142)<br />
+	at org.eclipse.team.core.RepositoryProvider.unmap(RepositoryProvider.java:289)<br />
+	at org.eclipse.egit.core.project.GitProjectData$UnmapJob.run(GitProjectData.java:580)<br />
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:55)<br />
+Caused by: org.eclipse.team.core.TeamException: No provider registered for MicrowaveOven.<br />
+	at org.eclipse.team.core.RepositoryProvider.unmap(RepositoryProvider.java:256)<br />
+	&#8230; 2 more<br />
+!SUBENTRY 1 org.eclipse.team.core 4 0 2017-02-15 10:43:12.147<br />
+!MESSAGE No provider registered for MicrowaveOven.<br />
+!STACK 1<br />
+org.eclipse.team.core.TeamException: No provider registered for MicrowaveOven.<br />
+	at org.eclipse.team.core.RepositoryProvider.unmap(RepositoryProvider.java:256)<br />
+	at org.eclipse.egit.core.project.GitProjectData$UnmapJob.run(GitProjectData.java:580)<br />
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:55)<br />
+!SUBENTRY 2 org.eclipse.team.core 4 0 2017-02-15 10:43:12.147<br />
+!MESSAGE No provider registered for MicrowaveOven.</p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">5744</post-id>	</item>
+	</channel>
+</rss>

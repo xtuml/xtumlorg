@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>linux fedora install &#8211; xtUML</title>
+	<atom:link href="https://xtuml.org/forums/topic-tag/linux-fedora-install/feed/" rel="self" type="application/rss+xml" />
+	<link>https://xtuml.org</link>
+	<description>eXecutable Translatable UML with BridgePoint</description>
+	<lastBuildDate>Mon, 25 Nov 2013 15:31:09 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+
+<image>
+	<url>https://xtuml.org/wp-content/uploads/2020/08/gr-green-squares-sm@2x.png</url>
+	<title>linux fedora install &#8211; xtUML</title>
+	<link>https://xtuml.org</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+<site xmlns="com-wordpress:feed-additions:1">216077450</site>	<item>
+		<title>Tips for Installing on Linux Fedora 19</title>
+		<link>https://xtuml.org/forums/topic/tips-for-installing-on-linux-fedora-19/</link>
+		
+		<dc:creator><![CDATA[keithbrown]]></dc:creator>
+		<pubDate>Mon, 25 Nov 2013 15:28:49 +0000</pubDate>
+				<guid isPermaLink="false">http://xtuml-migrate.zipfish-sites.io/community/topic/tips-for-installing-on-linux-fedora-19/</guid>
+
+					<description><![CDATA[1) Tried to run installer. It failed with: [code title=&#8221;&#8221;]bash: ./xtUMLEditor_v4.1.2.ixl: /lib/ld-linux.so.2: bad ELF interpreter: No such file or directory[/code] This appears to be a library compatibility problem. I knew I would want wine eventually anyway, and thought installing it may pull in the libs I need. So I did: [code title=&#8221;&#8221;]$ sudo yum install [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>1)  Tried to run installer.  It failed with: </p>
+<p>[code title=&#8221;&#8221;]bash: ./xtUMLEditor_v4.1.2.ixl: /lib/ld-linux.so.2: bad ELF interpreter: No such file or directory[/code]</p>
+<p>  This appears to be a library compatibility problem.  I knew I would want wine<br />
+  eventually anyway, and thought installing it may pull in the libs I need.  So I did:</p>
+<p>[code title=&#8221;&#8221;]$ sudo yum install wine<br />
+$ sudo yum install gcc-c++[/code]</p>
+<p>  And let it pull in all the dependencies it wanted to.  After the wine install completed, the<br />
+  installer runs OK, but the installation is still not correct.  </p>
+<p>2) The post-install log (in ~/mgc/install.ixl/LOGS/) indicated failure running dos2unix, so:</p>
+<p>  [code title=&#8221;&#8221;]$ sudo yum install dos2unix[/code]</p>
+<p>  and re-run the the installer.  Now the install was good.</p>
+<p>3) However, when I ran Launcher.sh, nothing happens.  Looked at log (in ~/MentorGraphics/xtUMLEditor/eclipse/configuration)<br />
+   and see a SWT/gtk library error.  So:</p>
+<p>[code title=&#8221;&#8221;]$ sudo yum install compat-libstdc++-33<br />
+$ sudo yum install gtk2.i686[/code]</p>
+<p>xtUML Editor now starts properly.</p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1281</post-id>	</item>
+	</channel>
+</rss>

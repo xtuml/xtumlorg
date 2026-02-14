@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>component &#8211; xtUML</title>
+	<atom:link href="https://xtuml.org/forums/topic-tag/component/feed/" rel="self" type="application/rss+xml" />
+	<link>https://xtuml.org</link>
+	<description>eXecutable Translatable UML with BridgePoint</description>
+	<lastBuildDate>Wed, 25 Oct 2017 12:09:54 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+
+<image>
+	<url>https://xtuml.org/wp-content/uploads/2020/08/gr-green-squares-sm@2x.png</url>
+	<title>component &#8211; xtUML</title>
+	<link>https://xtuml.org</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+<site xmlns="com-wordpress:feed-additions:1">216077450</site>	<item>
+		<title>What should be the default modeling approach?</title>
+		<link>https://xtuml.org/forums/topic/what-should-be-the-default-modeling-approach/</link>
+		
+		<dc:creator><![CDATA[Lee Riemenschneider]]></dc:creator>
+		<pubDate>Wed, 25 Oct 2017 12:09:54 +0000</pubDate>
+				<guid isPermaLink="false">http://xtuml-migrate.zipfish-sites.io/community/topic/what-should-be-the-default-modeling-approach/</guid>
+
+					<description><![CDATA[This topic stems from a recent discussion in a feature request I submitted (#9864). In the discussion, package references were brought up as a way to model domains without components, which I had assumed, from the training videos on this site and much of the BridgePoint help documentation, was not a desired approach. Since the [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>This topic stems from a recent discussion in a feature request I submitted (#9864).</p>
+<p>In the discussion, package references were brought up as a way to model domains without components, which I had assumed, from the training videos on this site and much of the BridgePoint help documentation, was not a desired approach.</p>
+<p>Since the issue discussion might lead to training/documentation changes, I thought maybe we needed to (re)define the default modeling approach. I attached the list below to the issue, but thought this might be a good place to elicit feedback from the BridgePoint user community. Please add your comments about your desired modeling approach.</p>
+<p>Default modeling approaches:<br />
+1. Shlaer-Mellor/Executable UML book approach is:<br />
+    * Identify domains in system<br />
+    * Model domains in system<br />
+    * Combine domains (through largely unidentified means) to result in system</p>
+<p>2. xtUML training approach is:<br />
+    * One xtUML project (yes, IPR is covered, but mostly GPS Watch approach)<br />
+    * Library package with components representing domains<br />
+    * System package with component references<br />
+    * Run model compiler/project build to result in system</p>
+<p>3. What I would do in a large company/team development project:<br />
+    * Separate xtUML project for each domain<br />
+    * Separate xtUML project for each target system<br />
+    * Use components in domain projects was the default, but maybe now I&#8217;d use package references in the system project.</p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">5944</post-id>	</item>
+		<item>
+		<title>Building a simulatable model?</title>
+		<link>https://xtuml.org/forums/topic/building-a-simulatable-model/</link>
+		
+		<dc:creator><![CDATA[sfinnie]]></dc:creator>
+		<pubDate>Thu, 27 Nov 2014 13:00:59 +0000</pubDate>
+				<guid isPermaLink="false">http://xtuml-migrate.zipfish-sites.io/community/topic/building-a-simulatable-model/</guid>
+
+					<description><![CDATA[Hi all, Are there instructions anywhere for how to create a simulatable model? By &#8216;simulatable&#8217;, I mean one that can be run in verifier but that doesn&#8217;t need to be translated using a model compiler. I tried the following but am getting an error: 1. Create new xtuml project 2. Select &#8216;None&#8217; in the &#8220;select [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>Hi all,</p>
+<p>Are there instructions anywhere for how to create a simulatable model?  </p>
+<p>By &#8216;simulatable&#8217;, I mean one that can be run in verifier but that doesn&#8217;t need to be translated using a model compiler.  I tried the following but am getting an error:</p>
+<p>1. Create new xtuml project<br />
+2. Select &#8216;None&#8217; in the &#8220;select model compiler&#8221; step<br />
+3. Finish creation wizard<br />
+4. In Model Explorer, right click on project &amp; select &#8220;new package&#8221;, create package &#8220;foo&#8221;<br />
+5. Repeat above to create package &#8220;test foo&#8221;<br />
+6. Create simple class diagram for &#8220;foo&#8221; (Dog-Ownership-Person)<br />
+7. Create single class in &#8220;test foo&#8221; named &#8220;Test_Foo&#8221;.<br />
+8. Add state diagram to Test_Foo that tests the domain model in Foo (create instances of model, assert results as expected).<br />
+9. Add function in &#8220;test foo&#8221; package to instantiate Test_Foo class and send it the &#8216;setup&#8217; event<br />
+10. Right click on project in model explorer &amp; select &#8220;Launch Verifier&#8221;</p>
+<p>At this point the xtUML Debugging perspective opens, but then a dialogue with the following content appears:</p>
+<p>&#8220;Nothing to Verify.  Open the Debug dialog and check the configuration for this session&#8221;</p>
+<p>Not sure what this means?  The only &#8216;Debug Dialog&#8217; I can find is under Preferences (Window-&gt;Preferences-&gt;Run/Debug) but there&#8217;s nothing obvious in there.</p>
+<p>I can successfully run the Microwave example as above (right click on project, select &#8220;launch verifier&#8221;).</p>
+<p>So that suggests it&#8217;s something about my model.  The only obvious difference I can see is that the MW model includes a Component whereas mine doesn&#8217;t.</p>
+<p>I tried setting the MW model compiler to &#8220;None&#8221; (Right click project-&gt;Bridgepoint utilities-&gt;Set Model Compiler) and it still works fine, which further suggests something about my model.</p>
+<p>Thanks for any guidance.</p>
+<p> -Scott.</p>
+<p>PS: Great news on the open source announcement btw.  Best wishes to all at OneFact.</p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1947</post-id>	</item>
+		<item>
+		<title>Why Aren&#039;t Interfaces Tied To Components?</title>
+		<link>https://xtuml.org/forums/topic/why-arent-interfaces-tied-to-components/</link>
+		
+		<dc:creator><![CDATA[Lee Riemenschneider]]></dc:creator>
+		<pubDate>Fri, 30 Aug 2013 13:01:55 +0000</pubDate>
+				<guid isPermaLink="false">http://xtuml-migrate.zipfish-sites.io/community/topic/why-arent-interfaces-tied-to-components/</guid>
+
+					<description><![CDATA[As I&#8217;ve been working more with the &#8220;component representing domain&#8221; direction, I&#8217;ve noticed that bridges via interfaces appear to be very loosely linked to the component domain. For example, look at the HeartRateMonitor component in the GPS Watch example model. The HeartRateMonitor domain is &#8220;reused&#8221; via the Library package, but the interfaces to the domain [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>As I&#8217;ve been working more with the &#8220;component representing domain&#8221; direction, I&#8217;ve noticed that bridges via interfaces appear to be very loosely linked to the component domain. For example, look at the HeartRateMonitor component in the GPS Watch example model. The HeartRateMonitor domain is &#8220;reused&#8221; via the Library package, but the interfaces to the domain are specified outside of the HeartRateMonitor domain (and even the Library) via the HeartRateMonitorInterfaces package. Are they really considered separable? As a lark, you can add a provided interface onto the HeartRateMonitor component and formalize it to the Location interfaces. Why is this allowed? Is there any reason for this separation?</p>
+<p>My other problem with this separation comes from where the action language within the bridge occurs. It is now limited to the system integration of components. If an analyst wanted to add a procedural model to a bridge, it is now not possible. This includes domain functions. One would have to contrive a system around the domain to even allow a reuse scenario that doesn&#8217;t involve making a package of functions, that would then have to be called from the interface, most likely of the same name. Am I missing something, or is this a real issue?</p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1188</post-id>	</item>
+	</channel>
+</rss>

@@ -1,0 +1,338 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>xtUML</title>
+	<atom:link href="https://xtuml.org/feed/" rel="self" type="application/rss+xml" />
+	<link>https://xtuml.org</link>
+	<description>eXecutable Translatable UML with BridgePoint</description>
+	<lastBuildDate>Tue, 28 Dec 2021 19:42:26 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+
+<image>
+	<url>https://xtuml.org/wp-content/uploads/2020/08/gr-green-squares-sm@2x.png</url>
+	<title>xtUML</title>
+	<link>https://xtuml.org</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+<site xmlns="com-wordpress:feed-additions:1">216077450</site>	<item>
+		<title>Textual xtUML</title>
+		<link>https://xtuml.org/textual-xtuml/</link>
+					<comments>https://xtuml.org/textual-xtuml/#respond</comments>
+		
+		<dc:creator><![CDATA[cort]]></dc:creator>
+		<pubDate>Tue, 28 Dec 2021 19:42:26 +0000</pubDate>
+				<category><![CDATA[Announcements]]></category>
+		<guid isPermaLink="false">https://xtuml.org/?p=7466</guid>
+
+					<description><![CDATA[Dear Modelers, Significant progress has been made on a specifications of textual xtUML and separately of graphics.  This note concerns the specification of textual semantic xtUML.  This spec will serve a few purposes. It specifies a full notation of structural Shlaer-Mellor textually. It specifies how models will be persisted under BridgePoint (supplanting the OOA of [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>Dear Modelers,</p>
+<div></div>
+<div>Significant progress has been made on a specifications of textual xtUML and separately of graphics.  This note concerns the specification of textual semantic xtUML.  This spec will serve a few purposes.</div>
+<div>
+<ol>
+<li>It specifies a full notation of structural Shlaer-Mellor textually.</li>
+<li>It specifies how models will be persisted under BridgePoint (supplanting the OOA of OOA instance strategy currently employed).</li>
+<li>It defines a textual exchange mechanism.</li>
+<li>It loosens the coupling between the Method and tooling opening many options for editors, interpreters and translators.  (Human readable semantic text is much more accessible than a collection of OOA of OOA instances.)</li>
+<li>It opens dialogue for the addition/deletion of Method and tooling features and potential convergences.</li>
+</ol>
+<div>If you like, please review the linked specification.  Syntax and style feedback are fine, but we are really looking for &#8220;big picture&#8221; issues.  Here are a few substantive topics to think about while reviewing.</div>
+</div>
+<div>
+<ul>
+<li>containment</li>
+<li>element identification (fully qualified &#8220;paths&#8221;)</li>
+<li>scoping and visibility</li>
+<li>type system</li>
+<li>state machine semantics (initial state, terminal state, creation event)</li>
+<li>inclusion (package references)</li>
+<li>exclusion of non-executable elements (use cases, etc)</li>
+<li>action language agnosticism (or multi-theism ;)</li>
+</ul>
+<div>What this specification implies:</div>
+<div>
+<ul>
+<li>diff/merge becomes much more tractable</li>
+<li>Models can be edited outside of BridgePoint (and then sync&#8217;d).</li>
+<li>Models can be edited simultaneously with a graphical editor and a textual editor (updating in both directions).</li>
+<li>A variety of editors, interpreters and model compilers can choose to operate upon text rather than OOA of OOA instances.</li>
+<li>Differing diagram editor/renders can be connected (e.g. Flatland) to these semantics.</li>
+<li>Semantics can optionally be reasoned about in unambiguous text rather than (together with) diagrammatic content.</li>
+</ul>
+</div>
+<div><a href="https://github.com/xtuml/bridgepoint/blob/master/doc-bridgepoint/notes/12330_textual_xtuml/12330_textual_xtuml.adoc" target="_blank" rel="noopener" data-saferedirecturl="https://www.google.com/url?q=https://github.com/xtuml/bridgepoint/blob/master/doc-bridgepoint/notes/12330_textual_xtuml/12330_textual_xtuml.adoc&amp;source=gmail&amp;ust=1640806587661000&amp;usg=AOvVaw14PJB5DV_dyXB67We8gssO">https://github.com/xtuml/<wbr />bridgepoint/blob/master/doc-<wbr />bridgepoint/notes/12330_<wbr />textual_xtuml/12330_textual_<wbr />xtuml.adoc</a></div>
+</div>
+<div></div>
+<div>The single file example model in this folder is instructive.  It is a textual representation of the GPS Watch.</div>
+<div><a href="https://github.com/xtuml/bridgepoint/tree/master/doc-bridgepoint/notes/12330_textual_xtuml/example" target="_blank" rel="noopener" data-saferedirecturl="https://www.google.com/url?q=https://github.com/xtuml/bridgepoint/tree/master/doc-bridgepoint/notes/12330_textual_xtuml/example&amp;source=gmail&amp;ust=1640806587661000&amp;usg=AOvVaw3UT451GzXqtTx8X535MMEw">https://github.com/xtuml/<wbr />bridgepoint/tree/master/doc-<wbr />bridgepoint/notes/12330_<wbr />textual_xtuml/example</a></div>
+<div></div>
+<div>There are no dates or deadlines.  The spec is prerequisite to any development.</div>
+<div></div>
+<div>Kudos to those who have done the heavy lifting and 1F for sponsoring the effort.  And credit is due to the original authors of MASL; we are standing on their shoulders.</div>
+<div></div>
+<div>Cheers!</div>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://xtuml.org/textual-xtuml/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">7466</post-id>	</item>
+		<item>
+		<title>How Shall I Persist?</title>
+		<link>https://xtuml.org/how-shall-i-persist/</link>
+					<comments>https://xtuml.org/how-shall-i-persist/#respond</comments>
+		
+		<dc:creator><![CDATA[cort]]></dc:creator>
+		<pubDate>Sun, 12 Dec 2021 23:53:04 +0000</pubDate>
+				<category><![CDATA[Announcements]]></category>
+		<guid isPermaLink="false">https://xtuml.org/?p=7454</guid>
+
+					<description><![CDATA[Persisting Model Data How should model data be persisted?  Should it be persisted as instances of the metamodel (directly mappable but not readable) or as human-readable, parsable text?  This presentation gives a balanced argument both ways.  Read it; it is important! HowShallPersist]]></description>
+										<content:encoded><![CDATA[<h1>Persisting Model Data</h1>
+<p>How should model data be persisted?  Should it be persisted as instances of the metamodel (directly mappable but not readable) or as human-readable, parsable text?  This presentation gives a balanced argument both ways.  Read it; it is important!</p>
+<p><a href="https://xtuml.org/wp-content/uploads/2021/12/HowShallPersist.pdf">HowShallPersist</a></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://xtuml.org/how-shall-i-persist/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">7454</post-id>	</item>
+		<item>
+		<title>xtUML Days 2021 Presentations</title>
+		<link>https://xtuml.org/xtuml-days-2021-presentations/</link>
+					<comments>https://xtuml.org/xtuml-days-2021-presentations/#respond</comments>
+		
+		<dc:creator><![CDATA[cort]]></dc:creator>
+		<pubDate>Mon, 08 Nov 2021 19:53:19 +0000</pubDate>
+				<category><![CDATA[Announcements]]></category>
+		<guid isPermaLink="false">https://xtuml.org/?p=7431</guid>
+
+					<description><![CDATA[xtUML Days 2021 Presentations xtUML Days 2021 was held via Zoom 27 October 2021 Analysis and Modeling of Software Systems with Shlaer-Mellor (xUML) &#8211; Leon Starr (keynote) XTU &#8211; An Open Source Framework for Hand Coded Executable UML Models &#8211; Nils Paulsson Implicit Bridging with Domain Specific Languages &#8211; Campbell McCausland Persistent Shlaer-Mellor Modeling &#8211; [&#8230;]]]></description>
+										<content:encoded><![CDATA[<h1>xtUML Days 2021 Presentations</h1>
+<p>xtUML Days 2021 was held via Zoom 27 October 2021</p>
+<p><a href="https://youtu.be/_Cwv7xZSww0" target="_blank" rel="noopener">Analysis and Modeling of Software Systems with Shlaer-Mellor (xUML)</a> &#8211; Leon Starr (keynote)</p>
+<p><a href="https://youtu.be/D_KGgufu_Tg" target="_blank" rel="noopener">XTU &#8211; An Open Source Framework for Hand Coded Executable UML Models</a> &#8211; Nils Paulsson</p>
+<p><a href="https://youtu.be/pXsrsOnx4tg" target="_blank" rel="noopener">Implicit Bridging with Domain Specific Languages</a> &#8211; Campbell McCausland</p>
+<p><a href="https://youtu.be/9F_F49MyMSo" target="_blank" rel="noopener">Persistent Shlaer-Mellor Modeling</a> &#8211; Levi Starrett</p>
+<p><a href="https://youtu.be/L2z9ln8_CV0" target="_blank" rel="noopener">Shlaer-Mellor Commons &#8211; How Others See Us</a> &#8211; Rob Day</p>
+<p><a href="https://youtu.be/bNhwHYvormc" target="_blank" rel="noopener">Communities Made for Humans</a> &#8211; Emily Carter</p>
+<p><a href="https://youtu.be/SFJovqyy-ok" target="_blank" rel="noopener">Spinning Up a Self-Driving Shlaer-Mellor Team</a> &#8211; Melanie Gurunathan</p>
+<p><a href="https://youtu.be/AaJa8flAvMY" target="_blank" rel="noopener">Shlaer-Mellor Benchmarking &#8211; Measuring and Comparing Performance</a> &#8211; David Skinner</p>
+<p><a href="https://youtu.be/vCgn657AMec" target="_blank" rel="noopener">Modeling and Time &#8211; Simulated Time and Timebase Manipulation</a> &#8211; John Wolfe, Alasdar Mullarney</p>
+<p><a href="https://youtu.be/GWxjLIpWHgY" target="_blank" rel="noopener">Shlaer-Mellor Commons &#8211; OOA/Modeling Team Update</a> &#8211; Michael Lee</p>
+<p><a href="https://youtu.be/tsLFWsheKlA" target="_blank" rel="noopener">Shlaer-Mellor Commons &#8211; RD/Tooling Team Update</a> &#8211; John Wolfe</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://xtuml.org/xtuml-days-2021-presentations/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">7431</post-id>	</item>
+		<item>
+		<title>Time and Clocks</title>
+		<link>https://xtuml.org/time-and-clocks/</link>
+					<comments>https://xtuml.org/time-and-clocks/#respond</comments>
+		
+		<dc:creator><![CDATA[cort]]></dc:creator>
+		<pubDate>Wed, 13 Oct 2021 21:42:27 +0000</pubDate>
+				<category><![CDATA[Announcements]]></category>
+		<guid isPermaLink="false">https://xtuml.org/?p=7408</guid>
+
+					<description><![CDATA[Here is a link to a Leslie Lamport paper on Time in distributed systems.]]></description>
+										<content:encoded><![CDATA[<p><a href="https://xtuml.org/wp-content/uploads/2021/10/time-clocks.pdf">Here</a> is a link to a Leslie Lamport paper on Time in distributed systems.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://xtuml.org/time-and-clocks/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">7408</post-id>	</item>
+		<item>
+		<title>Introducing the Shlaer-Mellor Commons</title>
+		<link>https://xtuml.org/introducing-the-shlaer-mellor-commons/</link>
+					<comments>https://xtuml.org/introducing-the-shlaer-mellor-commons/#respond</comments>
+		
+		<dc:creator><![CDATA[cort]]></dc:creator>
+		<pubDate>Thu, 15 Jul 2021 17:58:06 +0000</pubDate>
+				<category><![CDATA[Announcements]]></category>
+		<category><![CDATA[Events]]></category>
+		<guid isPermaLink="false">https://xtuml.org/?p=7365</guid>
+
+					<description><![CDATA[Members of the Shlaer-Mellor community met to review the formation of the Shlaer-Mellor Commons.  The Shlaer-Mellor Commons exists to foster a community of collaboration, camaraderie and advocacy around the method, models and tooling. This meeting began with a short update on planning for the xtUML Days 2021 conference, and then the bulk of the meeting [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>Members of the Shlaer-Mellor community met to review the formation of the Shlaer-Mellor Commons.  The Shlaer-Mellor Commons exists to foster a community of collaboration, camaraderie and advocacy around the method, models and tooling.</p>
+<p>This meeting began with a short update on planning for the xtUML Days 2021 conference, and then the bulk of the meeting discussed the formation of the Shlaer-Mellor Commons.</p>
+<p>Here is a document defining the <a href="https://xtuml.org/wp-content/uploads/2021/07/Shlaer-Mellor-Commons.pdf">Shlaer-Mellor Commons</a>.</p>
+<p>Here is the short presentation updating plans for xtUML Days 2021: <a href="https://xtuml.org/wp-content/uploads/2021/07/xtUMLSteeringCommittee2021July.pdf">xtUMLSteeringCommittee2021July</a>.</p>
+<p>Here is the presentation describing the Shlaer-Mellor Commons and introducing leadership of the various teams:  <a href="https://xtuml.org/wp-content/uploads/2021/07/S-M-Commons-Presentation.pdf">S-M Commons Presentation</a>.</p>
+<p>Here is a youtube video recording of the Zoom meeting where these documents were presented and discussed.  The presentation on the Shlaer-Mellor Commons begins 7:15 into the video.  <a href="https://www.youtube.com/watch?v=6HMlU2jJ31s" target="_blank" rel="noopener">https://www.youtube.com/watch?v=6HMlU2jJ31s</a></p>
+<p>&nbsp;</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://xtuml.org/introducing-the-shlaer-mellor-commons/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">7365</post-id>	</item>
+		<item>
+		<title>xtUML Days 2020</title>
+		<link>https://xtuml.org/xtuml-days-2020/</link>
+		
+		<dc:creator><![CDATA[cort]]></dc:creator>
+		<pubDate>Mon, 22 Jun 2020 19:21:38 +0000</pubDate>
+				<category><![CDATA[Announcements]]></category>
+		<guid isPermaLink="false">https://xtuml.org/?p=6409</guid>
+
+					<description><![CDATA[Information for xtUML Days 2020 is available here.]]></description>
+										<content:encoded><![CDATA[
+<p>Information for <a href="https://xtuml.github.io/xtuml.github.io/xday/xday2020.html" target="_blank" rel="noopener">xtUML Days 2020</a> is available <a href="https://xtuml.github.io/xtuml.github.io/xday/xday2020.html" target="_blank" rel="noopener">here</a>.</p>
+
+
+
+<figure class="wp-block-image size-large"><a href="https://xtuml.github.io/xtuml.github.io/xday/xday2020.html" target="_blank" rel="noopener"><img fetchpriority="high" decoding="async" width="1024" height="237" src="https://xtuml.org/wp-content/uploads/2020/06/xdaybanner-1024x237.png" alt="" class="wp-image-6410" srcset="https://xtuml.org/wp-content/uploads/2020/06/xdaybanner-1024x237.png 1024w, https://xtuml.org/wp-content/uploads/2020/06/xdaybanner-300x69.png 300w, https://xtuml.org/wp-content/uploads/2020/06/xdaybanner-768x178.png 768w, https://xtuml.org/wp-content/uploads/2020/06/xdaybanner.png 1080w" sizes="(max-width: 1024px) 100vw, 1024px" /></a></figure>
+
+
+
+<p></p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">6409</post-id>	</item>
+		<item>
+		<title>Panda &#8211; Open Source Development</title>
+		<link>https://xtuml.org/panda-open-source-development/</link>
+		
+		<dc:creator><![CDATA[cort]]></dc:creator>
+		<pubDate>Tue, 12 May 2020 15:35:33 +0000</pubDate>
+				<category><![CDATA[Announcements]]></category>
+		<guid isPermaLink="false">http://xtuml-migrate.zipfish-sites.io/?p=6369</guid>
+
+					<description><![CDATA[Panda OSS Project]]></description>
+										<content:encoded><![CDATA[
+<p>BridgePoint is Open Source Software (OSS).  It is free.  However, OSS is not free like &#8220;free beer&#8221;; it is more like &#8220;free puppy&#8221;.  Just like a puppy, open source software requires care and maintenance.  Some members of the xtUML Community contribute to BridgePoint by finding and fixing bugs, writing code for new features or helping to write documentation.</p>
+
+
+
+<p>Other members of the community fund these activities.  Usually, it is a company running a project that employs BridgePoint tooling in their development processes.</p>
+
+
+
+<p>One such project is active in May of 2020.  The project is name <em><strong>Panda</strong></em>.  The specification is also open source.  Please see it <a href="https://onefact.net/wp-content/uploads/2020/05/Panda11939SRS.pdf" target="_blank" rel="noopener">here</a> and follow along with the progress of the project.</p>
+
+
+
+<figure class="wp-block-image size-large"><img decoding="async" width="613" height="583" src="https://xtuml.org/wp-content/uploads/2020/05/panda.jpg" alt="" class="wp-image-6371" srcset="https://xtuml.org/wp-content/uploads/2020/05/panda.jpg 613w, https://xtuml.org/wp-content/uploads/2020/05/panda-300x285.jpg 300w" sizes="(max-width: 613px) 100vw, 613px" /></figure>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">6369</post-id>	</item>
+		<item>
+		<title>xtUML Days 2019 UK Presentations</title>
+		<link>https://xtuml.org/xtuml-days-2019-uk-presentations/</link>
+		
+		<dc:creator><![CDATA[cort]]></dc:creator>
+		<pubDate>Sun, 15 Sep 2019 15:05:03 +0000</pubDate>
+				<category><![CDATA[Events]]></category>
+		<guid isPermaLink="false">http://xtuml-migrate.zipfish-sites.io/?p=6258</guid>
+
+					<description><![CDATA[xtUML Days 2019 UK was held in Cheltenham. Many of the Shlaer-Mellor elite and active were in attendance. Find here a list of the presentations. Shlaer-Mellor Modeling in Japan xtUML in the Field: Robotic Soil Sampling Formal Modeling and UML-B OOA &#8217;20 Overview and Method Debate Modeling Communications Waterloo AutoCoder Architecture Architectures &#8211; Panel Discussion [&#8230;]]]></description>
+										<content:encoded><![CDATA[
+<p>xtUML Days 2019 UK was held in Cheltenham. Many of the Shlaer-Mellor elite and active were in attendance. Find here a list of the presentations.</p>
+
+
+
+<ul class="wp-block-list">
+<li><a href="https://xtuml.org/wp-content/uploads/2019/09/xtUMLdayUK-Takao-r1-final.pdf">Shlaer-Mellor Modeling in Japan</a></li>
+<li><a href="https://xtuml.org/wp-content/uploads/2019/09/xtUMLintheField.pdf">xtUML in the Field: Robotic Soil Sampling</a></li>
+<li><a href="https://xtuml.org/wp-content/uploads/2019/09/SNOOK_xtUML2019.pdf">Formal Modeling and UML-B</a></li>
+<li><a href="https://xtuml.org/wp-content/uploads/2019/09/OOABookOverviewDebate.pdf">OOA &#8217;20 Overview and Method Debate</a></li>
+<li><a href="https://xtuml.org/wp-content/uploads/2019/09/Modelling-Communications-xtUML-Day-2019.pdf">Modeling Communications</a></li>
+<li>Waterloo AutoCoder Architecture</li>
+<li><a href="https://xtuml.org/wp-content/uploads/2019/09/ArchitecturePanel.pdf">Architectures &#8211; Panel Discussion</a></li>
+<li><a href="https://xtuml.org/wp-content/uploads/2019/09/xtUMLDays2019_hisazumi.pdf">Modeling Education in Japan</a></li>
+<li><a href="https://xtuml.org/wp-content/uploads/2019/09/SMRTcryptoextensions.pdf">Shlaer-Mellor Runtime with Cryptographic Extensions</a></li>
+</ul>
+
+
+
+<p>As many as were able to be published are linked above.</p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">6258</post-id>	</item>
+		<item>
+		<title>xtUML Days 2018 Presentations</title>
+		<link>https://xtuml.org/xtuml-days-2018-presentations/</link>
+					<comments>https://xtuml.org/xtuml-days-2018-presentations/#respond</comments>
+		
+		<dc:creator><![CDATA[cort]]></dc:creator>
+		<pubDate>Thu, 25 Oct 2018 15:41:40 +0000</pubDate>
+				<category><![CDATA[Announcements]]></category>
+		<guid isPermaLink="false">http://xtuml-migrate.zipfish-sites.io/?p=6199</guid>
+
+					<description><![CDATA[xtUML Days joined forces with MODELS&#8217;18 to provide an opportunity to mingle the communities. Here are all of the presentations (that could be released): Day 1 Flyer (agenda) Shlaer-Mellor xtUML Overview Shlaer-Mellor OOA Original Overhead Transparency Intro Big Machine Big Model &#8211; Modeling Industrial Machinery 1-3-5 Application, Dialects, Architectures Constraint Modeling with Albert Einstein xtUML [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>xtUML Days joined forces with MODELS&#8217;18 to provide an opportunity to mingle the communities.</p>
+<p>Here are all of the presentations (that could be released):</p>
+<ul>
+<li><a href="https://xtuml.org/wp-content/uploads/2018/10/xtUML-Day-2018-Copenhagen-Flyer-Day-1-Only.pdf">Day 1 Flyer (agenda)</a></li>
+<li><a href="https://xtuml.org/wp-content/uploads/2018/10/xtUMLDaysShlaerMellorOverview.pdf">Shlaer-Mellor xtUML Overview</a></li>
+<li><a href="https://xtuml.org/wp-content/uploads/2018/10/Shlaer-Mellor-OOA-Class.pdf">Shlaer-Mellor OOA Original Overhead Transparency Intro</a></li>
+<li><a href="https://xtuml.org/wp-content/uploads/2018/10/xtUML-2018-Presentation-Modeling-for-Industrial-Machinery.pdf">Big Machine Big Model &#8211; Modeling Industrial Machinery</a></li>
+<li><a href="https://xtuml.org/wp-content/uploads/2018/10/1-3-5.pdf">1-3-5 Application, Dialects, Architectures</a></li>
+<li><a href="https://xtuml.org/wp-content/uploads/2018/10/EinsteinRiddle.pdf">Constraint Modeling with Albert Einstein</a></li>
+<li><a href="https://xtuml.org/wp-content/uploads/2018/10/Shinshu-Modeling-Class.pdf">xtUML at Shinshu University</a></li>
+<li><a href="https://xtuml.org/wp-content/uploads/2018/10/NavigatingTheRoverWithxtUML-Short.pdf">Roving in xtUML</a></li>
+<li><a href="https://xtuml.org/wp-content/uploads/2018/10/10-Steps-to-Enhancing-BridgePoint.pdf">10 Steps to a BridgePoint Enhancement</a></li>
+<li><a href="https://xtuml.org/wp-content/uploads/2018/10/xtUML-Day-2018-Copenhagen-Flyer-Day-2-Only.pdf">Day 2 Flyer (agenda)</a></li>
+<li><a href="https://xtuml.org/wp-content/uploads/2018/10/BridgePoint-Show-and-Tell.pdf">“Show and Tell” &#8211; updates since xtUML Days 2017</a></li>
+<li><a href="https://xtuml.org/wp-content/uploads/2018/10/Deployments.pdf">Deployment Modeling</a></li>
+<li><a href="https://xtuml.org/wp-content/uploads/2018/10/Work-in-Progress.pdf">Work in Progress</a></li>
+<li><a href="https://xtuml.org/wp-content/uploads/2018/10/Roadmap-Possibilities.pdf">Roadmap Possibilities</a></li>
+</ul>
+<p>Thank you to all of the presenters able to release their presentations to the community.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://xtuml.org/xtuml-days-2018-presentations/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">6199</post-id>	</item>
+		<item>
+		<title>xtUML Days at MODELS</title>
+		<link>https://xtuml.org/xtuml-days-at-models/</link>
+					<comments>https://xtuml.org/xtuml-days-at-models/#respond</comments>
+		
+		<dc:creator><![CDATA[cort]]></dc:creator>
+		<pubDate>Wed, 11 Jul 2018 15:11:59 +0000</pubDate>
+				<category><![CDATA[Announcements]]></category>
+		<guid isPermaLink="false">http://xtuml-migrate.zipfish-sites.io/?p=6140</guid>
+
+					<description><![CDATA[xtUML Days 2018 is co-located with MODELS in Copenhagen in October.  MODELS is increasing its focus on Industrial Modeling while maintaining the academic and research strength of the conference.  The graphic highlights the different industrial opportunities at MODELS this year.]]></description>
+										<content:encoded><![CDATA[<p><strong>xtUML Days</strong> 2018 is co-located with <strong>MODELS</strong> in Copenhagen in October.  MODELS is increasing its focus on Industrial Modeling while maintaining the academic and research strength of the conference.  The graphic highlights the different industrial opportunities at MODELS this year.</p>
+<p><figure id="attachment_6139" aria-describedby="caption-attachment-6139" style="width: 640px" class="wp-caption alignnone"><a href="https://xtuml.org/wp-content/uploads/2018/07/models-flyer.png"><img decoding="async" class="wp-image-6139 size-large" src="https://xtuml.org/wp-content/uploads/2018/07/models-flyer-721x1024.png" alt="MODELS 2018 Industry Program" width="640" height="909" srcset="https://xtuml.org/wp-content/uploads/2018/07/models-flyer-721x1024.png 721w, https://xtuml.org/wp-content/uploads/2018/07/models-flyer-211x300.png 211w, https://xtuml.org/wp-content/uploads/2018/07/models-flyer-768x1091.png 768w, https://xtuml.org/wp-content/uploads/2018/07/models-flyer.png 964w" sizes="(max-width: 640px) 100vw, 640px" /></a><figcaption id="caption-attachment-6139" class="wp-caption-text">MODELS 2018 Industry Program</figcaption></figure></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://xtuml.org/xtuml-days-at-models/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">6140</post-id>	</item>
+	</channel>
+</rss>

@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+	<rss version="2.0"
+		xmlns:content="http://purl.org/rss/1.0/modules/content/"
+		xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+		xmlns:dc="http://purl.org/dc/elements/1.1/"
+		xmlns:atom="http://www.w3.org/2005/Atom"
+
+			>
+
+	<channel>
+
+		<title>xtUML &#187; All Posts</title>
+		<atom:link href="https://xtuml.org/forums/community/executable-uml-and-xtuml-methodology/feed/" rel="self" type="application/rss+xml" />
+		<link>https://xtuml.org/forums/community/executable-uml-and-xtuml-methodology/feed/</link>
+		<description></description>
+		<lastBuildDate>Fri, 13 Feb 2026 23:45:11 +0000</lastBuildDate>
+		<generator>https://bbpress.org/?v=2.6.14</generator>
+		<language>en-US</language>
+
+		
+		
+					
+				<item>
+					<guid>https://xtuml.org/forums/topic/ooa-20-questions-event-queue-overrun/#post-6356</guid>
+					<title><![CDATA[Reply To: OOA &#039;20 Questions: event queue overrun]]></title>
+					<link>https://xtuml.org/forums/topic/ooa-20-questions-event-queue-overrun/#post-6356</link>
+					<pubDate>Mon, 17 Feb 2020 13:16:09 +0000</pubDate>
+					<dc:creator>Nils</dc:creator>
+
+					<description>
+						<![CDATA[
+						<p>I agree, this is an issue for the Platform Specific Model (PSM) to handle, similar to a stack overflow. The Plaform Independent Model (PIM) just assumes (and correctly so) that events are delivered. This is true for bridges as well as class instances. If there are explicit requirements on QoS, then that should either be modeled in the PIM or formulated as a requirement on the particular PSM.</p>
+<p>/Nils</p>
+						]]>
+					</description>
+
+					
+					
+				</item>
+
+			
+				<item>
+					<guid>https://xtuml.org/forums/topic/ooa-20-questions-collection-types/#post-6354</guid>
+					<title><![CDATA[Reply To: OOA &#039;20 Questions: Collection types]]></title>
+					<link>https://xtuml.org/forums/topic/ooa-20-questions-collection-types/#post-6354</link>
+					<pubDate>Mon, 17 Feb 2020 13:02:26 +0000</pubDate>
+					<dc:creator>Nils</dc:creator>
+
+					<description>
+						<![CDATA[
+						<p>Since xtUML uses relational theory, which is based on set theory, we allready have all the collections we need via our set operators (select .. where &#8230;). Yes I know there are some operators missing in Bridgepoint (and highly desired) but lets just ignore that for the puprose of the discussion ;-).</p>
+<p>/Nils</p>
+						]]>
+					</description>
+
+					
+					
+				</item>
+
+			
+				<item>
+					<guid>https://xtuml.org/forums/topic/ooa-20-questions-collection-types/#post-6353</guid>
+					<title><![CDATA[Reply To: OOA &#039;20 Questions: Collection types]]></title>
+					<link>https://xtuml.org/forums/topic/ooa-20-questions-collection-types/#post-6353</link>
+					<pubDate>Mon, 17 Feb 2020 13:00:58 +0000</pubDate>
+					<dc:creator>Nils</dc:creator>
+
+					<description>
+						<![CDATA[
+						<p>Since xtUML uses relational theory, which is based on set theory, we allready have all the collections we need via our set operators (select .. where &#8230;). Yes I know there are some operators missing (and highly anticipated) but lets just ignore that for the puprose of the discussion ;-).</p>
+<p>/Nils</p>
+						]]>
+					</description>
+
+					
+					
+				</item>
+
+			
+				<item>
+					<guid>https://xtuml.org/forums/topic/ooa-20-questions-delayed-accelerated-event-to-self/#post-6351</guid>
+					<title><![CDATA[Reply To: OOA &#039;20 Questions: Delayed accelerated event to self]]></title>
+					<link>https://xtuml.org/forums/topic/ooa-20-questions-delayed-accelerated-event-to-self/#post-6351</link>
+					<pubDate>Mon, 17 Feb 2020 12:27:01 +0000</pubDate>
+					<dc:creator>Nils</dc:creator>
+
+					<description>
+						<![CDATA[
+						<p>I&#8217;ve heard about this approach with 2 queues as well elsewhere. The thing is, at any given time and for a given class instance, there can be at most 1 self-directed event (non-delayed). Consequently, using a queue for self-directed events is overkill. All that is needed is a simple reference to the last sent self-directed event. When that reference is empty, it&#8217;s time to get next event from the queue. </p>
+<p>I&#8217;m not following you all the way but my understanding of the xtUML formalism is that there 3 kinds of queues; bridge queues, class instance queues and a delay queue (probably what you call the time domain). The delay queue is only a holding place for delayed events waiting for their timer to expire. When that happen, the event is pushed to the class instance queue in the same way as any non-self-directed event. So, refering the original post, the answer is Yes.</p>
+<p>Probably a good time to check out if Leslie Lamport has something to say on the subject matter.</p>
+<p>/Nils</p>
+						]]>
+					</description>
+
+					
+					
+				</item>
+
+			
+				<item>
+					<guid>https://xtuml.org/forums/topic/the-role-of-the-metamodel/#post-6333</guid>
+					<title><![CDATA[The Role of the Metamodel]]></title>
+					<link>https://xtuml.org/forums/topic/the-role-of-the-metamodel/#post-6333</link>
+					<pubDate>Tue, 05 Nov 2019 21:52:54 +0000</pubDate>
+					<dc:creator>Lee Riemenschneider</dc:creator>
+
+					<description>
+						<![CDATA[
+						<p>One of the things that might need to be stated or clarified by OOA &#8217;20 is the roles of the various components of an xtUML toolset. I have given this some thought (<a href="https://notabug.org/lwriemen/smexuml-tk" rel="nofollow">https://notabug.org/lwriemen/smexuml-tk</a>), but there hasn&#8217;t been much discussion that I can remember.</p>
+<p>Now that we&#8217;re down to one xtUML toolset (BridgePoint), we should be able to have a nice open conversation on what the necessary domains are to compose an xtUML toolset.</p>
+<p>The metamodel in my mind should be the arbiter of whether a domain model is correct. The other domains I have imagined are Architecture (model compiler), model editor, and model verifier.</p>
+<p>Feel free to weigh in on this.</p>
+						]]>
+					</description>
+
+					
+					
+				</item>
+
+			
+				<item>
+					<guid>https://xtuml.org/forums/topic/how-important-is-referential-formalization-choice/#post-6327</guid>
+					<title><![CDATA[Reply To: How important is referential formalization choice?]]></title>
+					<link>https://xtuml.org/forums/topic/how-important-is-referential-formalization-choice/#post-6327</link>
+					<pubDate>Thu, 03 Oct 2019 12:03:26 +0000</pubDate>
+					<dc:creator>Lee Riemenschneider</dc:creator>
+
+					<description>
+						<![CDATA[
+						<p>At least looking at this closer made me realize I hadn&#8217;t constrained referential attributes to identifiers. (Doh!)</p>
+<p>I do have the relationship between non-composition relationships and referential attributes as unconditional on both ends as &#8216;is formalized by&#8217; M:1 &#8216;formalizes&#8217;, so the metamodel is formalizing all identifiers. I think this is correct. It should be the choice of the model editor to filter the referentials displayed for presentation to the user (via analyst direction).</p>
+						]]>
+					</description>
+
+					
+					
+				</item>
+
+			
+				<item>
+					<guid>https://xtuml.org/forums/topic/how-important-is-referential-formalization-choice/#post-6326</guid>
+					<title><![CDATA[Reply To: How important is referential formalization choice?]]></title>
+					<link>https://xtuml.org/forums/topic/how-important-is-referential-formalization-choice/#post-6326</link>
+					<pubDate>Tue, 01 Oct 2019 14:02:54 +0000</pubDate>
+					<dc:creator>Lee Riemenschneider</dc:creator>
+
+					<description>
+						<![CDATA[
+						<p>I guess I should clarify. When I say &#8220;identifier&#8221;, I mean the unique identifier for an instance whether it is composed of one or many attributes.<br />
+    Referentials in BridgePoint are created upon explicit formalization of the relationship in the model editor. The formalize command asks you to choose the identifier (per the terminology I stated above) to use, which then determines which attributes to show as referential attributes.</p>
+						]]>
+					</description>
+
+					
+					
+				</item>
+
+			
+				<item>
+					<guid>https://xtuml.org/forums/topic/how-important-is-referential-formalization-choice/#post-6324</guid>
+					<title><![CDATA[Reply To: How important is referential formalization choice?]]></title>
+					<link>https://xtuml.org/forums/topic/how-important-is-referential-formalization-choice/#post-6324</link>
+					<pubDate>Tue, 01 Oct 2019 09:56:36 +0000</pubDate>
+					<dc:creator>Sean Kavanagh</dc:creator>
+
+					<description>
+						<![CDATA[
+						<p>Surely you can only switch formalisation from Id 1 to Id 2 in very simply cases. I prefer to create natural domain specific single or multiple attribute identifiers when ever I can rather than arbitrary single attribute identifiers.</p>
+						]]>
+					</description>
+
+					
+					
+				</item>
+
+			
+				<item>
+					<guid>https://xtuml.org/forums/topic/how-important-is-referential-formalization-choice/#post-6323</guid>
+					<title><![CDATA[How important is referential formalization choice?]]></title>
+					<link>https://xtuml.org/forums/topic/how-important-is-referential-formalization-choice/#post-6323</link>
+					<pubDate>Mon, 30 Sep 2019 12:46:10 +0000</pubDate>
+					<dc:creator>Lee Riemenschneider</dc:creator>
+
+					<description>
+						<![CDATA[
+						<p>Was wondering about how important the ability to formalize referentials on (e.g.) identifier 1 vs identifier 2 was to the analyst<br />
+. This isn&#8217;t associated with OOA &#8217;20, just a question for my metamodel work.<br />
+    The easy case is to always formalize on identifier 1. The second easiest case would be to formalize on all identifiers. I&#8217;m thinking that the formalization is a graphical editor nicety for communication purposes, but wondering how the interplay between the model editor domain and the metamodel domain would work.<br />
+    Any thoughts?</p>
+						]]>
+					</description>
+
+					
+					
+				</item>
+
+			
+				<item>
+					<guid>https://xtuml.org/forums/topic/ooa-20-questions-polymorphic-events/#post-6315</guid>
+					<title><![CDATA[Reply To: OOA &#039;20 Questions: Polymorphic Events]]></title>
+					<link>https://xtuml.org/forums/topic/ooa-20-questions-polymorphic-events/#post-6315</link>
+					<pubDate>Fri, 27 Sep 2019 18:55:21 +0000</pubDate>
+					<dc:creator>Lee Riemenschneider</dc:creator>
+
+					<description>
+						<![CDATA[
+						<p>As many of you have seen before, I don&#8217;t believe polymorphic events are real in Shlaer-Mellor. I think the only reason they came into existence is because the process models (action languages) allow selection of supertype instances. Supertype instances don&#8217;t really exist in Shlaer-Mellor. All instances of objects are members of a subset, which is drawn as a class (improper subsets) or a supertype-subtype hierarchy (proper subset).<br />
+    As I wrote <a href="https://shlaer-mellor-metamodel.blogspot.com/2012/01/some-ideas.html" rel="nofollow">here</a>, &#8220;I think the mistaken view of super/subtyping as a relationship is what causes such invalid concepts like polymorphism and having to formalize a super/subtype relationship to enter the Shlaer-Mellor model space.&#8221;<br />
+    In BridgePoint OAL, all events are directed at instances, but selection of an instance can often involve navigating the supertype relationship to see if a subtype exists. This becomes very tedious, so polymorphic events sound like a good idea. As Sean describes above, ASL (and MASL) direct events at objects/classes. This means every member of the set has to handled the event. (The hierarchy priority Sean described sounds like  further super/subtype relationship dementia.)<br />
+    H.S. Lahman and I had a lengthy discussion about broadcast vs targeted events in the now-gone Yahoo! Executable UML group. I don&#8217;t remember if Lahman was advocating an object-level broadcast or a domain-wide broadcast (which would require every event label in a domain to be unique), but I think we agreed that every object instance could decide if it needed to handle the event. If you were to support object-broadcast events, you would also remove the need for polymorphic events as every event would be defined at the object level, and available to all subtype state model segments (a term to use if you consider spliced state model to be a good thing (I do!)).</p>
+						]]>
+					</description>
+
+					
+					
+				</item>
+
+					
+		
+	</channel>
+	</rss>
+

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>C++ model compiler &#8211; xtUML</title>
+	<atom:link href="https://xtuml.org/forums/topic-tag/c-model-compiler/feed/" rel="self" type="application/rss+xml" />
+	<link>https://xtuml.org</link>
+	<description>eXecutable Translatable UML with BridgePoint</description>
+	<lastBuildDate>Sun, 30 Aug 2015 21:17:48 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+
+<image>
+	<url>https://xtuml.org/wp-content/uploads/2020/08/gr-green-squares-sm@2x.png</url>
+	<title>C++ model compiler &#8211; xtUML</title>
+	<link>https://xtuml.org</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+<site xmlns="com-wordpress:feed-additions:1">216077450</site>	<item>
+		<title>Error from C++ compiler after adding SystemConfigurationPackage marking</title>
+		<link>https://xtuml.org/forums/topic/error-from-c-compiler-after-adding-systemconfigurationpackage-marking/</link>
+		
+		<dc:creator><![CDATA[sm4rpq]]></dc:creator>
+		<pubDate>Sun, 30 Aug 2015 21:17:48 +0000</pubDate>
+				<guid isPermaLink="false">http://xtuml-migrate.zipfish-sites.io/community/topic/error-from-c-compiler-after-adding-systemconfigurationpackage-marking/</guid>
+
+					<description><![CDATA[Hello! I&#8217;m testing out the new free bridgepoint version. Lots of new things to discover and play with. Have been a BP user at work for around 10 years but the last few years have not offered any projects so my latest contact was with 1.5.2 and MC-2020. Made a small model to check out [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>Hello!</p>
+<p>I&#8217;m testing out the new free bridgepoint version. Lots of new things to discover and play with. Have been a BP user at work for around 10 years but the last few years have not offered any projects so my latest contact was with 1.5.2 and MC-2020.</p>
+<p>Made a small model to check out some integration stuff without much luck. And while actually reading the documentation I saw that some markings should be added. But after adding</p>
+<p>.invoke MarkSystemConfigurationPackage( &#8220;System&#8221; )</p>
+<p>To system.mark I get a lot of error messages from the model compiler. Seems there are some bug in there. First one is a complaint about R4707 which I have checked and it does not exist in the metamodel. For complete listing of error messages see below.</p>
+<p>Would I be better off trying to fetch a newer version from github?</p>
+<p>I do need C++. Using the C model compiler is not an option. I will be doing some extensions and dynamic binding will be needed. I just have to re-learn everything as this is MC3020 and every change I have done previously was in MC2020 which looks quite different.</p>
+<p>q.component.arc: 520:  ERROR:  Related Object Pair &#8216;CL_IIR&#8217; and &#8216;CL_POR&#8217; is not specified properly &#8211; either &#8216;R4707&#8217; is not a relationship or the direction is incorrectly specified.<br />
+q.component.arc: 528:  ERROR:  Unable to find &#8216;cl_ic_provider&#8217; on stack.<br />
+q.component.arc: 528:  ERROR:  NOT_EMPTY operator expects INST_REF or INST_REF_SET rvalue.<br />
+q.component.arc: 528:  ERROR:  Invalid operation.<br />
+q.component.arc: 417:  ERROR:  Attribute of selected object does not exist.<br />
+q.component.arc: 420:  ERROR:  Instance Reference Variable for Object &#8216;C_PO&#8217; has cardinality 0.<br />
+q.component.arc: 420:  ERROR:  Object Attribute &#8216;Id&#8217; Undefined.<br />
+q.component.arc: 279:  ERROR:  Instance Reference Variable for Object &#8216;TE_PO&#8217; has cardinality 0.<br />
+q.component.arc: 279:  ERROR:  Attribute Not a valid attribute of object.<br />
+q.component.arc: 279:  ERROR:  First operand has invalid type.<br />
+q.component.arc: 279:  ERROR:  Invalid operation.<br />
+q.component.arc: 520:  ERROR:  Related Object Pair &#8216;CL_IIR&#8217; and &#8216;CL_POR&#8217; is not specified properly &#8211; either &#8216;R4707&#8217; is not a relationship or the direction is incorrectly specified.<br />
+q.component.arc: 528:  ERROR:  Unable to find &#8216;cl_ic_provider&#8217; on stack.<br />
+q.component.arc: 528:  ERROR:  NOT_EMPTY operator expects INST_REF or INST_REF_SET rvalue.<br />
+q.component.arc: 528:  ERROR:  Invalid operation.<br />
+q.component.arc: 417:  ERROR:  Attribute of selected object does not exist.<br />
+q.component.arc: 420:  ERROR:  Instance Reference Variable for Object &#8216;C_PO&#8217; has cardinality 0.<br />
+q.component.arc: 420:  ERROR:  Object Attribute &#8216;Id&#8217; Undefined.<br />
+q.component.arc: 279:  ERROR:  Instance Reference Variable for Object &#8216;TE_PO&#8217; has cardinality 0.<br />
+q.component.arc: 279:  ERROR:  Attribute Not a valid attribute of object.<br />
+q.component.arc: 279:  ERROR:  First operand has invalid type.<br />
+q.component.arc: 279:  ERROR:  Invalid operation.<br />
+q.component.arc: 520:  ERROR:  Related Object Pair &#8216;CL_IIR&#8217; and &#8216;CL_POR&#8217; is not specified properly &#8211; either &#8216;R4707&#8217; is not a relationship or the direction is incorrectly specified.<br />
+q.component.arc: 528:  ERROR:  Unable to find &#8216;cl_ic_provider&#8217; on stack.<br />
+q.component.arc: 528:  ERROR:  NOT_EMPTY operator expects INST_REF or INST_REF_SET rvalue.<br />
+q.component.arc: 528:  ERROR:  Invalid operation.<br />
+q.component.arc: 520:  ERROR:  Related Object Pair &#8216;CL_IIR&#8217; and &#8216;CL_POR&#8217; is not specified properly &#8211; either &#8216;R4707&#8217; is not a relationship or the direction is incorrectly specified.<br />
+q.component.arc: 528:  ERROR:  Unable to find &#8216;cl_ic_provider&#8217; on stack.<br />
+q.component.arc: 528:  ERROR:  NOT_EMPTY operator expects INST_REF or INST_REF_SET rvalue.<br />
+q.component.arc: 528:  ERROR:  Invalid operation.<br />
+q.component.arc: 417:  ERROR:  Attribute of selected object does not exist.<br />
+q.component.arc: 420:  ERROR:  Instance Reference Variable for Object &#8216;C_PO&#8217; has cardinality 0.<br />
+q.component.arc: 420:  ERROR:  Object Attribute &#8216;Id&#8217; Undefined.<br />
+q.component.arc: 279:  ERROR:  Instance Reference Variable for Object &#8216;TE_PO&#8217; has cardinality 0.<br />
+q.component.arc: 279:  ERROR:  Attribute Not a valid attribute of object.<br />
+q.component.arc: 279:  ERROR:  First operand has invalid type.<br />
+q.component.arc: 279:  ERROR:  Invalid operation.</p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">5249</post-id>	</item>
+	</channel>
+</rss>

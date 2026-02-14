@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>associative class &#8211; xtUML</title>
+	<atom:link href="https://xtuml.org/forums/topic-tag/associative-class/feed/" rel="self" type="application/rss+xml" />
+	<link>https://xtuml.org</link>
+	<description>eXecutable Translatable UML with BridgePoint</description>
+	<lastBuildDate>Fri, 06 Nov 2015 02:29:41 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+
+<image>
+	<url>https://xtuml.org/wp-content/uploads/2020/08/gr-green-squares-sm@2x.png</url>
+	<title>associative class &#8211; xtUML</title>
+	<link>https://xtuml.org</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+<site xmlns="com-wordpress:feed-additions:1">216077450</site>	<item>
+		<title>Associative Classes and Referential Attributes</title>
+		<link>https://xtuml.org/forums/topic/associative-classes-and-referential-attributes/</link>
+		
+		<dc:creator><![CDATA[Lee Riemenschneider]]></dc:creator>
+		<pubDate>Fri, 06 Nov 2015 02:29:41 +0000</pubDate>
+				<guid isPermaLink="false">http://xtuml-migrate.zipfish-sites.io/community/topic/associative-classes-and-referential-attributes/</guid>
+
+					<description><![CDATA[This topic reared it&#8217;s ugly head in discussion of a bug fix between John Wolfe and I. John suggested we continue any further discussion in public, but here&#8217;s the thing&#8230;&#8221;reared it&#8217;s ugly head&#8221; is a commentary on the history of referential attributes in Shlaer-Mellor/xtUML. Referential attributes have definitely been controversial. The earliest mention of removing [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>This topic reared it&#8217;s ugly head in discussion of a bug fix between John Wolfe and I. John suggested we continue any further discussion in public, but here&#8217;s the thing&#8230;&#8221;reared it&#8217;s ugly head&#8221; is a commentary on the history of referential attributes in Shlaer-Mellor/xtUML. Referential attributes have definitely been controversial. The earliest mention of removing them I found is in the <a href="https://xtuml.org/wp-content/uploads/2015/10/esmug_1996.txt">1996 esmug mailing list.</a> The topic keeps coming up throughout the life of the mailing list. Steve Mellor&#8217;s post in the 2000 discussion is well worth the read. (Search for &#8220;Two points to add to the fray&#8230;&#8221;) The topic then jumped into the <a href="https://groups.yahoo.com/neo/groups/executableuml/info" target="_blank" rel="noopener">Yahoo! Executable UML group</a> in 2003, and kept cropping up while that group was active.</p>
+<p>So&#8230;once again into the fray! ;-)</p>
+<p>Bug #578, &#8220;GPS Watch: Incorrect conditionality on certain associations&#8221;, requested a change to conditional on two relationships that made them conditional on both ends. The recommended place to put the referential attributes in a 0..1:0..1 relationship is in an Associative Class, </p>
+<p>so I asked, &#8220;should associative classes be added? (Referential attribute recommendation)&#8221; </p>
+<p>to which John replied, &#8220;please help me understand what additional information would be captured by associative classes or how adding referential attributes into the mix would improve the model.&#8221;</p>
+<p>Lee: &#8220;I tend to adopt a strict no NULLs policy when I model, so associative classes whenever there is relational ambiguity.&#8221;</p>
+<p>John: &#8220;I&#8217;d like to understand your no-NULLs policy, but we should probably move this conversation to the forum. I lean toward class models with no artificial classes, so I would never add an associative class that does not provide an abstraction of a meaningful concept in the subject matter. I also avoid using referential attributes unless they add value to the model (e.g., when they are part of an identifier).<br />
+Associations are a very powerful aspect of the method, and they can be used in a number of ways. Often the absence of a link (a null association) captures quite useful knowledge about the status of the system, so I would never impose a no-NULLs restrictions on my models.&#8221;</p>
+<p>I think I&#8217;ll do a little reading of past conversations, before I submit a reply.</p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">5437</post-id>	</item>
+	</channel>
+</rss>

@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>mac bridgepoint abort crash &#8211; xtUML</title>
+	<atom:link href="https://xtuml.org/forums/topic-tag/mac-bridgepoint-abort-crash/feed/" rel="self" type="application/rss+xml" />
+	<link>https://xtuml.org</link>
+	<description>eXecutable Translatable UML with BridgePoint</description>
+	<lastBuildDate>Thu, 17 May 2018 15:43:21 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+
+<image>
+	<url>https://xtuml.org/wp-content/uploads/2020/08/gr-green-squares-sm@2x.png</url>
+	<title>mac bridgepoint abort crash &#8211; xtUML</title>
+	<link>https://xtuml.org</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+<site xmlns="com-wordpress:feed-additions:1">216077450</site>	<item>
+		<title>Persistent crash on MacOS</title>
+		<link>https://xtuml.org/forums/topic/persistent-crash-on-macos/</link>
+		
+		<dc:creator><![CDATA[bgat]]></dc:creator>
+		<pubDate>Thu, 17 May 2018 15:43:21 +0000</pubDate>
+				<guid isPermaLink="false">http://xtuml-migrate.zipfish-sites.io/community/topic/persistent-crash-on-macos/</guid>
+
+					<description><![CDATA[Guys: Bridgepoint is aborting on MacOS whenever I do a second build of a project. The first build attempt always seems to go fine, but when I do a subsequent clean/build, I get the following crash report. The problem is repeatable with the GPS watch example. Suggestions welcome! Process: bridgepoint [6463] Path: /private/var/folders/*/BridgePoint.app/Contents/MacOS/bridgepoint Identifier: org.xtuml.bp.product [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>Guys:</p>
+<p>Bridgepoint is aborting on MacOS whenever I do a second build of a project. The first build attempt always seems to go fine, but when I do a subsequent clean/build, I get the following crash report. The problem is repeatable with the GPS watch example.  Suggestions welcome!</p>
+<p>Process:               bridgepoint [6463]<br />
+Path:                  /private/var/folders/*/BridgePoint.app/Contents/MacOS/bridgepoint<br />
+Identifier:            org.xtuml.bp.product<br />
+Version:               6.13.0 (6.13.0.201805112044)<br />
+Code Type:             X86-64 (Native)<br />
+Parent Process:        ??? [1]<br />
+Responsible:           bridgepoint [6463]<br />
+User ID:               501</p>
+<p>Date/Time:             2018-05-17 10:28:42.446 -0500<br />
+OS Version:            Mac OS X 10.13.4 (17E202)<br />
+Report Version:        12<br />
+Bridge OS Version:     3.0 (14Y664)<br />
+Anonymous UUID:        BD071D08-481B-89DF-D2EB-CCE5AEA5A43B</p>
+<p>Time Awake Since Boot: 59000 seconds</p>
+<p>System Integrity Protection: enabled</p>
+<p>Notes:                 Translocated Process</p>
+<p>Crashed Thread:        0  Dispatch queue: com.apple.main-thread</p>
+<p>Exception Type:        EXC_BAD_ACCESS (SIGABRT)<br />
+Exception Codes:       KERN_INVALID_ADDRESS at 0x000000015098cd78<br />
+Exception Note:        EXC_CORPSE_NOTIFY</p>
+<p>VM Regions Near 0x15098cd78:<br />
+    mapped file            000000014944e000-0000000149918000 [ 4904K] r&#8211;/r-x SM=ALI<br />
+&#8211;&gt;<br />
+    VM_ALLOCATE            00000006c0000000-00000006c7c00000 [124.0M] rw-/rwx SM=PRV  </p>
+<p>Application Specific Information:<br />
+CGBlt_copyBytes: buffer check:</p>
+<p>abort() called</p>
+<p>Thread 0 Crashed:: Dispatch queue: com.apple.main-thread<br />
+0   libsystem_kernel.dylib        	0x00007fff79391b6e __pthread_kill + 10<br />
+1   libsystem_pthread.dylib       	0x00007fff7955c080 pthread_kill + 333<br />
+2   libsystem_c.dylib             	0x00007fff792ed1ae abort + 127<br />
+3   libjvm.dylib                  	0x0000000108cd629f os::abort(bool) + 25<br />
+4   libjvm.dylib                  	0x0000000108dfd3de VMError::report_and_die() + 2304<br />
+5   libjvm.dylib                  	0x0000000108cd7eca JVM_handle_bsd_signal + 1131<br />
+6   libjvm.dylib                  	0x0000000108cd412f signalHandler(int, __siginfo*, void*) + 47<br />
+7   libsystem_platform.dylib      	0x00007fff7954ff5a _sigtramp + 26<br />
+8   ???                           	0x00000001007040e0 0 + 4302323936<br />
+9   com.apple.CoreGraphics        	0x00007fff5136df15 CGBlt_copyBytes + 101<br />
+10  com.apple.CoreGraphics        	0x00007fff5136f7fb argb32_image + 4999<br />
+11  com.apple.CoreGraphics        	0x00007fff516da901 ripl_Mark + 22<br />
+12  com.apple.CoreGraphics        	0x00007fff516d6d11 RIPLayerBltImage + 1035<br />
+13  com.apple.CoreGraphics        	0x00007fff514400c7 ripc_RenderImage + 228<br />
+14  com.apple.CoreGraphics        	0x00007fff514416eb ripc_DrawImage + 856<br />
+15  com.apple.CoreGraphics        	0x00007fff513aa400 CGContextDelegateDrawImage + 41<br />
+16  com.apple.AppKit              	0x00007fff4e656f43 __backing_store_DrawImage_block_invoke + 70<br />
+17  com.apple.AppKit              	0x00007fff4e653275 backing_store_delegate + 962<br />
+18  com.apple.AppKit              	0x00007fff4e94d6aa backing_store_DrawImage.llvm.2667B97D + 514<br />
+19  com.apple.CoreGraphics        	0x00007fff513aa400 CGContextDelegateDrawImage + 41<br />
+20  com.apple.AppKit              	0x00007fff4e94e544 backing_store_DrawWindowContents.llvm.2667B97D + 1197<br />
+21  com.apple.CoreGraphics        	0x00007fff513b3b1d CGContextDelegateDrawWindowContents + 59<br />
+22  com.apple.SkyLight            	0x00007fff732539b4 SLContextCopyWindowContentsToRect + 178<br />
+23  com.apple.AppKit              	0x00007fff4e82e987 _NSRenderImageFromWindow + 1454<br />
+24  com.apple.AppKit              	0x00007fff4e82e3b9 _NXScroll + 451<br />
+25  com.apple.AppKit              	0x00007fff4eddc7ba NSCopyBitsFromGraphicsContext + 312<br />
+26  com.apple.AppKit              	0x00007fff4eddc67c NSCopyBits + 58<br />
+27  libswt-pi-cocoa-4530.jnilib   	0x0000000127fa7ed9 Java_org_eclipse_swt_internal_cocoa_OS_NSCopyBits + 187<br />
+28  ???                           	0x00000001098099f4 0 + 4454390260<br />
+29  ???                           	0x000000010c572e54 0 + 4502007380<br />
+30  ???                           	0x00000001097fa2bd 0 + 4454326973<br />
+31  ???                           	0x00000001097fa2bd 0 + 4454326973<br />
+32  ???                           	0x00000001097fa302 0 + 4454327042<br />
+33  ???                           	0x00000001097fa2bd 0 + 4454326973<br />
+34  ???                           	0x000000010aa7fc24 0 + 4473748516<br />
+35  ???                           	0x000000010c580174 0 + 4502061428</p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">6093</post-id>	</item>
+	</channel>
+</rss>

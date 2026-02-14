@@ -1,0 +1,41 @@
+.elementor-6685 .elementor-element.elementor-element-5db54f1:not(.elementor-motion-effects-element-type-background), .elementor-6685 .elementor-element.elementor-element-5db54f1 > .elementor-motion-effects-container > .elementor-motion-effects-layer{background-color:var( --e-global-color-primary );}.elementor-6685 .elementor-element.elementor-element-5db54f1{transition:background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;padding:40px 40px 40px 40px;}.elementor-6685 .elementor-element.elementor-element-5db54f1 > .elementor-background-overlay{transition:background 0.3s, border-radius 0.3s, opacity 0.3s;}.elementor-6685 .elementor-element.elementor-element-ceb8ae4{text-align:center;}.elementor-6685 .elementor-element.elementor-element-ceb8ae4 .elementor-heading-title{font-family:"proxima-nova", Sans-serif;color:var( --e-global-color-accent );}.elementor-6685 .elementor-element.elementor-element-e38a934 > .elementor-container > .elementor-column > .elementor-widget-wrap{align-content:flex-start;align-items:flex-start;}.elementor-6685 .elementor-element.elementor-element-e38a934{padding:40px 40px 40px 40px;}.elementor-6685 .elementor-element.elementor-element-9c460b9 > .elementor-widget-container{margin:21px 0px 0px 0px;}.elementor-6685 .elementor-element.elementor-element-9c460b9{--box-border-color:var( --e-global-color-primary );--box-border-width:2px;--box-border-radius:0px;--header-color:var( --e-global-color-primary );--nested-list-indent:25px;--item-text-color:var( --e-global-color-primary );--item-text-hover-color:var( --e-global-color-primary );--item-text-hover-decoration:underline;--item-text-active-color:var( --e-global-color-secondary );--marker-color:var( --e-global-color-primary );--marker-size:0px;}.elementor-6685 .elementor-element.elementor-element-9c460b9 .elementor-toc__header-title{text-align:start;}.elementor-6685 .elementor-element.elementor-element-9c460b9 .elementor-toc__header{flex-direction:row;}.elementor-6685 .elementor-element.elementor-element-9c460b9 .elementor-toc__list-item{font-family:"proxima-nova", Sans-serif;font-size:16px;font-weight:500;}@media(max-width:767px){.elementor-6685 .elementor-element.elementor-element-e38a934{padding:0px 0px 0px 0px;}.elementor-6685 .elementor-element.elementor-element-be0307a > .elementor-element-populated{padding:10px 10px 10px 10px;}}/* Start custom CSS for table-of-contents, class: .elementor-element-9c460b9 */.elementor-toc__list-item .elementor-toc__list-item a{
+    font-weight: 300;
+}
+
+.elementor-toc__header{
+    display: none;
+}/* End custom CSS */
+/* Start custom CSS for section, class: .elementor-element-e38a934 */#vh-eighty{
+    min-height: 70vh
+}/* End custom CSS */
+/* Start custom CSS */a.fe_btn, .wpcw_fe_quiz_submit input.fe_btn {
+    color: white;
+    text-shadow: none;
+    border-radius: 0px;
+    padding: 10px 15px;
+   
+    border: none;
+  
+    background: #47438E;
+    text-decoration: none;
+    -webkit-box-shadow: none;
+}
+
+.wpcw_fe_progress_box_pending {
+    border-color: #26C510;
+    background: none;
+    border: #47438E;
+
+}
+
+@media only screen and (max-width: 480px){
+    .bbp-topic-voice-count,.bbp-topic-reply-count{
+        width: 20% !important;
+    }
+    .bbp-topic-title{
+        width:60% !important;
+    }
+    .bbp-topic-freshness{
+        display: none !important;
+    }
+}/* End custom CSS */

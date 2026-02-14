@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>uchar UDT markings &#8211; xtUML</title>
+	<atom:link href="https://xtuml.org/forums/topic-tag/uchar-udt-markings/feed/" rel="self" type="application/rss+xml" />
+	<link>https://xtuml.org</link>
+	<description>eXecutable Translatable UML with BridgePoint</description>
+	<lastBuildDate>Mon, 08 Apr 2013 19:14:38 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+
+<image>
+	<url>https://xtuml.org/wp-content/uploads/2020/08/gr-green-squares-sm@2x.png</url>
+	<title>uchar UDT markings &#8211; xtUML</title>
+	<link>https://xtuml.org</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+<site xmlns="com-wordpress:feed-additions:1">216077450</site>	<item>
+		<title>xtUML core datatypes, UDTs and model compilation</title>
+		<link>https://xtuml.org/forums/topic/xtuml-core-datatypes-udts-and-model-compilation/</link>
+		
+		<dc:creator><![CDATA[Dean]]></dc:creator>
+		<pubDate>Mon, 08 Apr 2013 19:14:38 +0000</pubDate>
+				<guid isPermaLink="false">http://xtuml-migrate.zipfish-sites.io/community/topic/xtuml-core-datatypes-udts-and-model-compilation/</guid>
+
+					<description><![CDATA[Recently I was asked by a new xtUML modeler, “In many programming languages like C++ and Java, or in hardware description languages like VHDL and Verilog, there are many variants of the fundamental numerical datatypes that developers use to optimize the final implementation. Why then in xtUML are there only two numerical core datatypes: integer [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>Recently I was asked by a new xtUML modeler, “In many programming languages like C++ and Java, or in hardware description languages like VHDL and Verilog, there are many variants of the fundamental numerical datatypes that developers use to optimize the final implementation. Why then in xtUML are there only two numerical core datatypes: integer and real?” Ironically, the answer is contained within the modeler’s question when they mentioned “to optimize the final implementation”. These variants of integer and real are in fact capturing Platform Specific Modeling (PSM) details, and in the xtUML methodology, PSM details are applied through a combination of entries in the marking files and capabilities in the model compiler.  The Platform Independent model (PIM) in xtUML can then be annotated with descriptive User Defined Types (UDTs) and each UDT mapped to a target language datatype using the TagDataTypePrecision marking in the datatypes.mark file. The format of the TagDataTypePrecision marking is </p>
+<p>.invoke TagDataTypePrecision( &#8220;MyDom&#8221;, &#8220;position&#8221;, &#8220;double&#8221;, &#8220;23.45&#8221; )</p>
+<p>where the parameters are component, datatype name, PSM datatype name, and initial value.<br />
+Similarly, UDTs that are to be implemented as pointer based datatypes are also a PSM detail and can be called out to the model compiler by using the MapDataTypeAsPointer tag in the datatypes.mark file. The format of this marking tag is</p>
+<p>.invoke MapDataTypeAsPointer( &#8220;MyDom&#8221;, &#8220;DataPacket&#8221;, &#8220;char&#8221;, &#8220;packet.h&#8221; )</p>
+<p>where the parameters are component, datatype name, pointer type, and optional include file to declare this type as pointer.</p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1065</post-id>	</item>
+	</channel>
+</rss>
