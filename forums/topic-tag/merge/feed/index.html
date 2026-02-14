@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>merge &#8211; xtUML</title>
+	<atom:link href="https://xtuml.org/forums/topic-tag/merge/feed/" rel="self" type="application/rss+xml" />
+	<link>https://xtuml.org</link>
+	<description>eXecutable Translatable UML with BridgePoint</description>
+	<lastBuildDate>Wed, 07 Aug 2013 19:13:08 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+
+<image>
+	<url>https://xtuml.org/wp-content/uploads/2020/08/gr-green-squares-sm@2x.png</url>
+	<title>merge &#8211; xtUML</title>
+	<link>https://xtuml.org</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+<site xmlns="com-wordpress:feed-additions:1">216077450</site>	<item>
+		<title>Git best practices</title>
+		<link>https://xtuml.org/forums/topic/git-best-practices/</link>
+		
+		<dc:creator><![CDATA[Bob Mulvey]]></dc:creator>
+		<pubDate>Wed, 07 Aug 2013 19:13:08 +0000</pubDate>
+				<guid isPermaLink="false">http://xtuml-migrate.zipfish-sites.io/community/topic/git-best-practices/</guid>
+
+					<description><![CDATA[git merge (egit vs git): As someone who prefers GUIs to command-line in most cases, I tend to use egit over git. While I do still go to the command-line on occasion, I have found that most things I do can be done with egit. However, git merge is something I prefer to do from [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>git merge (egit vs git):<br />
+As someone who prefers GUIs to command-line in most cases, I tend to use egit over git.   While I do still go to the command-line on occasion, I have found that most things I do can be done with egit.   However, git merge is something I prefer to do from the command line.   After a pull request is issued for a branch our process requires that the branch be merged and tested by someone other then the engineer that did the work.   The  github review and merge feature allows an issue to be quckly and easily merged and promoted when there are no conflicts, but it does NOT allow the change to be built and tested prior to the promotion, therefore process prevents it from being used in most cases.  Instead, the promoter must merge the changes into their local repository, build, test, and then push the merged branch.   In taking this approach, I would love to use egit to perform the merge.  However, a needed feature seems to be missing.  The feature is the ability to provide a message (a comment) with the merge.  For this reason, I prefer to go to the command-line to perform the merge.   Here are the steps I am taking:<br />
+_- checkout master from github<br />
+   (Git Repositories View &gt; Switch To &gt; branch)<br />
+       or<br />
+   git checkout<br />
+_- merge the branch into master:  git merge -m &#8221; # &#8221;<br />
+   The above causes the merge to be associated with the git issue tracking the change.  The -m is what egit does not seem to allow.<br />
+_- build and test the changes<br />
+_- If the test passes then push the changes to github.  If the test fails you can restore your local repository as follows:  git reset &#8212;hard origin/master</p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1178</post-id>	</item>
+	</channel>
+</rss>

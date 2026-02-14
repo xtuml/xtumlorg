@@ -1,0 +1,67 @@
+.elementor-6675 .elementor-element.elementor-element-c69c5bf:not(.elementor-motion-effects-element-type-background), .elementor-6675 .elementor-element.elementor-element-c69c5bf > .elementor-motion-effects-container > .elementor-motion-effects-layer{background-color:var( --e-global-color-primary );}.elementor-6675 .elementor-element.elementor-element-c69c5bf{transition:background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;}.elementor-6675 .elementor-element.elementor-element-c69c5bf > .elementor-background-overlay{transition:background 0.3s, border-radius 0.3s, opacity 0.3s;}.elementor-6675 .elementor-element.elementor-element-59ee094 > .elementor-widget-container{padding:40px 40px 015px 40px;}.elementor-6675 .elementor-element.elementor-element-59ee094{text-align:center;}.elementor-6675 .elementor-element.elementor-element-59ee094 .elementor-heading-title{color:var( --e-global-color-accent );}.elementor-6675 .elementor-element.elementor-element-8a6a93d > .elementor-widget-container{padding:0px 0px 25px 0px;}.elementor-6675 .elementor-element.elementor-element-8a6a93d{text-align:center;}.elementor-6675 .elementor-element.elementor-element-8a6a93d .elementor-heading-title{color:var( --e-global-color-accent );}.elementor-6675 .elementor-element.elementor-element-b62778c > .elementor-widget-container{padding:0px 0px 25px 0px;}.elementor-6675 .elementor-element.elementor-element-b62778c{text-align:center;}.elementor-6675 .elementor-element.elementor-element-b62778c .elementor-heading-title{color:var( --e-global-color-accent );}.elementor-6675 .elementor-element.elementor-element-3b13ae2 > .elementor-container{max-width:800px;}.elementor-6675 .elementor-element.elementor-element-6f6b1a0 > .elementor-widget-container{margin:035px 0px 025px 0px;}/* Start custom CSS for theme-post-content, class: .elementor-element-4d8c7ce */#bbpress-forums li.bbp-header{
+    padding: 10px 0px;
+    background: #fff;
+    border: none;
+    color: #47438E;
+    text-transform: uppercase;
+    font-weight: 600;
+    font-size: 14px;
+    font-family: "proxima-nova", Sans-serif;
+    border-bottom: 2px solid #47438E;
+}
+
+#bbpress-forums li.bbp-body ul.forum, #bbpress-forums li.bbp-body ul.topic, .bbp-reply-header {
+    border-top: 1px solid #47438E;
+    background-color: white;
+    padding: 15px 0;
+}
+
+.bbp-forum-freshness a,.bbp-topic-freshness a{
+    text-decoration: none ;
+}
+
+.bbp-forums,.bbp-topics, .bbp-replies{
+    border: none !important;
+}
+
+.bbp-forum-title, .bbp-topic-title a{
+    font-size: 16px;
+    font-weight: 400;
+    text-decoration: none !important;
+}
+.bbp-footer{
+    display: none;
+}
+
+.bbp-author-avatar img{
+    border-radius: 50%;
+}
+
+#bbpress-forums div.bbp-topic-tags{
+    float: left;
+}
+
+.bbp-template-notice{
+    display: none;
+}
+.bbp-reply-header {
+    background-color: white !important;
+    border-top: 2px solid #47438E !important;
+    padding-top: 25px !important;
+}
+
+.bbp-author-name{
+    font-size: 12px;
+    font-weight: 300;
+}/* End custom CSS */
+/* Start custom CSS */@media only screen and (max-width: 480px){
+    .bbp-topic-voice-count,.bbp-topic-reply-count{
+        width: 20% !important;
+    }
+    .bbp-topic-title{
+        width:60% !important;
+    }
+    .bbp-topic-freshness{
+        display: none !important;
+    }
+}/* End custom CSS */

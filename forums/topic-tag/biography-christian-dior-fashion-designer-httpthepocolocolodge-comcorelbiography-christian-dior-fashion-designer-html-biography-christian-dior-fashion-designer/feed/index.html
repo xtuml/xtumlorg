@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>biography christian dior fashion designer http://thepocolocolodge.com/corel/biography-christian-dior-fashion-designer.html biography christian dior fashion designer &#8211; xtUML</title>
+	<atom:link href="https://xtuml.org/forums/topic-tag/biography-christian-dior-fashion-designer-httpthepocolocolodge-comcorelbiography-christian-dior-fashion-designer-html-biography-christian-dior-fashion-designer/feed/" rel="self" type="application/rss+xml" />
+	<link>https://xtuml.org</link>
+	<description>eXecutable Translatable UML with BridgePoint</description>
+	<lastBuildDate>Tue, 29 Apr 2014 07:25:07 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+
+<image>
+	<url>https://xtuml.org/wp-content/uploads/2020/08/gr-green-squares-sm@2x.png</url>
+	<title>biography christian dior fashion designer http://thepocolocolodge.com/corel/biography-christian-dior-fashion-designer.html biography christian dior fashion designer &#8211; xtUML</title>
+	<link>https://xtuml.org</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+<site xmlns="com-wordpress:feed-additions:1">216077450</site>	<item>
+		<title>How to read model from Eclipse builder?</title>
+		<link>https://xtuml.org/forums/topic/how-to-read-model-from-eclipse-builder/</link>
+		
+		<dc:creator><![CDATA[sfinnie]]></dc:creator>
+		<pubDate>Tue, 29 Apr 2014 07:25:07 +0000</pubDate>
+				<guid isPermaLink="false">http://xtuml-migrate.zipfish-sites.io/community/topic/how-to-read-model-from-eclipse-builder/</guid>
+
+					<description><![CDATA[I&#8217;m trying to read a model from an eclipse builder &#8211; but not getting anything returned. Am using the API docs as posted on this thread (thanks Campbell). Is there something I need to do to initialise/access the model first? Builder code as follows: [code] protected IProject[] build(int kind, Map args, IProgressMonitor monitor) throws CoreException [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>I&#8217;m trying to read a model from an eclipse builder &#8211; but not getting anything returned.  Am using the API docs as posted on <a href="https://xtuml.org/community/topic/model-extraction-from-xtuml-editor/">this thread</a> (thanks Campbell).  Is there something I need to do to initialise/access the model first?  Builder code as follows:</p>
+<p>[code]<br />
+	protected IProject[] build(int kind, Map args, IProgressMonitor monitor)<br />
+			throws CoreException {<br />
+		MessageConsole console = getMessageConsole();<br />
+		MessageConsoleStream out = console.newMessageStream();</p>
+<p>		out.println(&#8220;Builder called for project &#8221; + getProject().getName());<br />
+                //try approach from LoadAndPersistaction.java<br />
+		ArrayList fElements = new ArrayList();<br />
+		Iterator iter = fElements.iterator();<br />
+		while (iter.hasNext()) {<br />
+			NonRootModelElement nrme = iter.next();<br />
+			out.println(&#8220;\tNon-root model element: &#8221; + nrme.Get_name());<br />
+		}</p>
+<p>                //try the API directly<br />
+		Package_c start = null;</p>
+<p>		PackageableElement_c[] pes = PackageableElement_c.getManyPE_PEsOnR8000(start);<br />
+		for(PackageableElement_c p:pes) {<br />
+			out.println(&#8220;\tProcessing PackageableElement &#8221; + p.Get_name());<br />
+		}<br />
+		out.println(&#8220;Builder completed for project &#8221; + getProject().getName());<br />
+		return null;<br />
+	}</p>
+<p>[/code] </p>
+<p>The builder is being called OK &#8211; start &amp; finish messages are being logged.  However, neither approach to reading model contents yields any results.  </p>
+<p>So: given I have the project instance, is there something else I need to do before accessing the model contents?</p>
+<p>Thanks,<br />
+Scott.</p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1371</post-id>	</item>
+	</channel>
+</rss>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>linux mint install ubuntu debian &#8211; xtUML</title>
+	<atom:link href="https://xtuml.org/forums/topic-tag/linux-mint-install-ubuntu-debian/feed/" rel="self" type="application/rss+xml" />
+	<link>https://xtuml.org</link>
+	<description>eXecutable Translatable UML with BridgePoint</description>
+	<lastBuildDate>Mon, 25 Nov 2013 19:47:03 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+
+<image>
+	<url>https://xtuml.org/wp-content/uploads/2020/08/gr-green-squares-sm@2x.png</url>
+	<title>linux mint install ubuntu debian &#8211; xtUML</title>
+	<link>https://xtuml.org</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+<site xmlns="com-wordpress:feed-additions:1">216077450</site>	<item>
+		<title>Tips for Installing on Linux Mint 15</title>
+		<link>https://xtuml.org/forums/topic/tips-for-installing-on-linux-mint-15/</link>
+		
+		<dc:creator><![CDATA[keithbrown]]></dc:creator>
+		<pubDate>Mon, 25 Nov 2013 15:41:38 +0000</pubDate>
+				<guid isPermaLink="false">http://xtuml-migrate.zipfish-sites.io/community/topic/tips-for-installing-on-linux-mint-15/</guid>
+
+					<description><![CDATA[1) Installer would not run. There is a JRE 32/64-bit compatibility problem. So: [code title=&#8221;&#8221;]$ sudo apt-get install ia32-libs-multiarch [/code] 2) I knew from other linux installs to make sure dos2unix is available: [code title=&#8221;&#8221;]$ sudo apt-get install dos2unix [/code] Note, on other ubuntu systems dos2unix does not technically exist. You have to use the [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>1) Installer would not run.  There is a JRE 32/64-bit compatibility problem. So:</p>
+<p>[code title=&#8221;&#8221;]$ sudo apt-get install ia32-libs-multiarch<br />
+[/code]</p>
+<p>2) I knew from other linux installs to make sure dos2unix is available:</p>
+<p>[code title=&#8221;&#8221;]$ sudo apt-get install dos2unix<br />
+[/code]</p>
+<p>Note, on other ubuntu systems dos2unix does not technically exist.  You have to use the &#8220;tofrodos&#8221; package:</p>
+<p>[code title=&#8221;&#8221;]$ sudo apt-get install tofrodos<br />
+$ cd /usr/bin<br />
+$ sudo ln -s  fromdos dos2unix<br />
+$ sudo ln -s todos unix2dos<br />
+[/code]</p>
+<p>3) When running the commercial BridgePoint tool, I know I want tools for code translation, so:<br />
+[code title=&#8221;&#8221;]$ sudo apt-get install wine<br />
+$ sudo apt-get install libstdc++5[/code]</p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1282</post-id>	</item>
+	</channel>
+</rss>

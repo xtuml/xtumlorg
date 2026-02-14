@@ -1,0 +1,11 @@
+:root{--page-title-display:none;}/* Start custom CSS */@media only screen and (max-width: 480px){
+    .bbp-forum-reply-count,.bbp-forum-topic-count{
+        width: 20% !important;
+    }
+    .bbp-forum-info{
+        width:60% !important;
+    }
+    .bbp-forum-freshness{
+        display: none !important;
+    }
+}/* End custom CSS */

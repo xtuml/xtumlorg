@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>build &#8211; xtUML</title>
+	<atom:link href="https://xtuml.org/forums/topic-tag/build/feed/" rel="self" type="application/rss+xml" />
+	<link>https://xtuml.org</link>
+	<description>eXecutable Translatable UML with BridgePoint</description>
+	<lastBuildDate>Tue, 12 Jul 2022 03:21:27 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+
+<image>
+	<url>https://xtuml.org/wp-content/uploads/2020/08/gr-green-squares-sm@2x.png</url>
+	<title>build &#8211; xtUML</title>
+	<link>https://xtuml.org</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+<site xmlns="com-wordpress:feed-additions:1">216077450</site>	<item>
+		<title>Build failed on Linux</title>
+		<link>https://xtuml.org/forums/topic/build-failed-on-linux/</link>
+		
+		<dc:creator><![CDATA[kae-made]]></dc:creator>
+		<pubDate>Tue, 12 Jul 2022 03:21:27 +0000</pubDate>
+				<guid isPermaLink="false">https://xtuml.org/forums/topic/build-failed-on-linux/</guid>
+
+					<description><![CDATA[Hi, current BridgePoint build environment doesn&#8217;t work. Now that I find the cause so I share it. python command doesn&#8217;t exist in latest Debian and Ubuntu. The python command of them is not python but python3. So python command can&#8217;t be found during build then build error happens. This problem is resolved by the following [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>Hi, current BridgePoint build environment doesn&#8217;t work.</p>
+<p>Now that I find the cause so I share it.<br />
+python command doesn&#8217;t exist in latest Debian and Ubuntu. The python command of them is not python but python3. So python command can&#8217;t be found during build then build error happens.<br />
+This problem is resolved by the following tips.</p>
+<p>sudo mv /usr/bin/python3 /usr/bin/python.</p>
+<p>By this, I&#8217;ve verified that the build runs to the end.<br />
+But created executable files are only for Linux and Mac.<br />
+I want it for Windows.<br />
+Please let me know how to create bridgepoint.exe file.</p>
+<p>Regards,</p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">7560</post-id>	</item>
+	</channel>
+</rss>
